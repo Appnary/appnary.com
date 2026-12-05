@@ -73,11 +73,23 @@ ${vigilNote} It is built to name the theme file or app behind each external scri
       "Shopify does not say which app added a script. Trace any third-party script on your storefront to its app, embed, or theme file with these steps.",
     category: "Security",
     publishedAt: "2026-10-14",
+    updatedAt: "2026-12-05",
     author: "The Appnary Team",
-    readingMinutes: 5,
+    readingMinutes: 6,
     tags: ["Shopify security", "Third-party scripts", "Apps"],
-    tldr: `List the domains that load on your storefront in the browser Network tab, match each to an app, then look for it in app embeds and the theme files. Scripts hard-coded in the theme are the ones that do not show up in the app list.`,
-    body: `Shopify's admin lists your installed apps. It does not list the scripts those apps put on your storefront, and it does not tell you which app a given script came from. Tracing a script takes three steps.
+    tldr: `Start with a free scanner that reads your storefront page and groups scripts by origin, then confirm in the browser Network tab. To tie each script to an app by hand, list the domains that load, match each to an app, then look in app embeds and the theme files. Scripts hard-coded in the theme are the ones that do not show up in the app list.`,
+    body: `Shopify's admin lists your installed apps. It does not list the scripts those apps put on your storefront, and it does not tell you which app a given script came from.
+
+## Which tool to start with
+
+Before you switch off any app embed, you want a list of what loads and who added it. Start with a free scanner you paste a storefront URL into, then check its list against your browser's developer tools. Here is how the options differ. The descriptions below come from each tool's own pages, and we have not tested them.
+
+- CrawlRaven's Shopify App Script Checker. Free. It reads the HTML of one storefront page and lists the script tags grouped by origin: theme assets, Shopify platform code, app scripts and third-party hosts. It reads the page HTML only, so scripts that are injected after the page loads will not appear.
+- Store Auditor. Describes itself as matching each script to the specific app that loaded it, using a fingerprint database. Use it when you want an app name per script rather than a grouping.
+- Browser developer tools. Free and already installed. The Network tab shows what actually loads, including scripts added at runtime. It lists domains, not apps, so you do the matching yourself, as in the steps below.
+- Vigil, our scanner. It is in development and cannot be installed today. It is built to tie each external script to a theme file or an app name and to read the rendered page, so runtime scripts show up. Until it is live, use one of the tools above.
+
+If you only have time for one check, run a scanner and then confirm anything unfamiliar in the Network tab. Tracing a script by hand takes three steps.
 
 ## Step 1: list what loads
 
@@ -104,6 +116,10 @@ Anything you cannot answer for is a candidate to remove. Turn embeds off in the 
 
 ${vigilNote} Its scan ties each external script to a file or an app name, and reads the rendered page too, so scripts added at runtime show up.`,
     faqs: [
+      {
+        q: `Which scanner should I start with to see which app loads each script?`,
+        a: `Start with a free scanner that reads your storefront page, such as CrawlRaven's Shopify App Script Checker, and confirm the result in your browser's Network tab. If you want an app name for each script, Store Auditor describes doing that. Page-HTML scanners can miss scripts added after the page loads, which the Network tab shows. Vigil, our scanner, is in development and cannot be installed yet.`,
+      },
       {
         q: `Can Shopify tell me which app added a script?`,
         a: `Not directly. The admin shows installed apps, but not the scripts they place on the storefront. You trace a script by its domain, the App embeds tab, and a search of the theme code.`,
