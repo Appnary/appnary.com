@@ -333,7 +333,7 @@ Apps add code in other ways. Shopify describes app embeds as app-provided elemen
 
 ## Where to look
 
-- Tag Manager. Open the container and review its tags. Each tag that loads a third-party script is a script on your storefront. Check who has publish access to the container, since a change there goes live without a theme edit.
+- Tag Manager. Open the container and review its tags. Each tag that loads a third-party script is a script on your storefront.
 - Customer events. In the Shopify admin, open Customer events and review the custom pixels and app pixels. Shopify says adding and using custom pixels is unsupported by Shopify, and that compliance, code security and updates are your responsibility.
 - App embeds. In the theme editor, open the App embeds tab. An old embed can still be switched on.
 - Theme code. Search for the container's ID and for the vendor domains you do recognize. This finds the snippet that loads the container, which tells you Tag Manager is in play.
