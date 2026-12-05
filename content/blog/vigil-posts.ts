@@ -104,7 +104,7 @@ A script gets onto a storefront in one of four ways:
 - App embed. Switched on in the theme editor's App embeds tab. Easy to find, and easy to turn off there.
 - App block. Added to a section by the app. It appears in the section list in the theme editor.
 - Theme code. A script tag typed into theme.liquid or a snippet, by an app's installer, a developer, or an agency. This is the one the app list will not show you.
-- Tag manager. A script loaded by Google Tag Manager or a similar tool. It does not appear in the theme at all, and it can load more scripts that you did not add.
+- Tag manager. A script loaded by Google Tag Manager or a similar tool. It does not appear in the theme at all, and it can load more scripts that you did not add. See [how to find a script loaded through Google Tag Manager](/blog/find-script-loaded-by-google-tag-manager-shopify).
 
 Search the theme code for each unknown domain. If there is a hit, the file and line tell you where it came from. If there is no hit, check the embeds and your tag manager.
 
@@ -303,6 +303,64 @@ This is in testing on development stores. Public MCP access for every store, and
       {
         q: `Can I use this today?`,
         a: `Only in testing on development stores with a per-store token. Public access and the App Store listing are planned.`,
+      },
+    ],
+  },
+  {
+    slug: "find-script-loaded-by-google-tag-manager-shopify",
+    title: "How to Find a Script Loaded Through Google Tag Manager on Shopify",
+    seoTitle: "Find a Shopify Script Loaded by Tag Manager",
+    excerpt:
+      "A script is running on your storefront but a search of the theme code finds nothing. Here is where it can come from when Google Tag Manager is involved, and how to trace it.",
+    metaDescription:
+      "Script on your Shopify storefront but not in your theme code? Check Google Tag Manager, custom pixels, and app embeds, and trace the script to its source.",
+    category: "Security",
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-05",
+    author: "The Appnary Team",
+    readingMinutes: 5,
+    tags: ["Shopify security", "Third-party scripts", "Tag Manager"],
+    tldr: `A script loaded through Google Tag Manager does not appear in your theme code. Look in three places: the tag list inside Tag Manager, Shopify's custom pixels in Customer events, and the App embeds tab in the theme editor. Then confirm what actually loads in the browser Network tab.`,
+    body: `If a script is loading on your storefront and a search of the theme code finds nothing, the script did not come from a file in the theme. When Google Tag Manager is on the store, it is one of the first places to check.
+
+## Why a search of the theme code finds nothing
+
+A script loaded by Google Tag Manager does not appear in the theme at all, and it can load more scripts that nobody added directly. The theme holds only the snippet that loads the container. What the container loads is managed in Tag Manager, not in your theme files.
+
+Shopify also has ways to run code without touching the theme. Shopify's help center says custom pixels let you track customer events "without having to modify your theme code", and that they load in a sandbox ([Shopify: Custom pixels](https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels)). The same help page has a section on creating a Google Tag Manager custom pixel, so on a store that uses one, Tag Manager can be loaded through Customer events rather than through the theme.
+
+Apps add code in other ways. Shopify describes app embeds as app-provided elements that can "add code to your online store without being visible to your customers", and says some apps inject code directly into your theme's code ([Shopify: Extending themes with apps](https://help.shopify.com/en/manual/online-store/themes/theme-structure/extend/apps)).
+
+## Where to look
+
+- Tag Manager. Open the container and review its tags. Each tag that loads a third-party script is a script on your storefront. Check who has publish access to the container, since a change there goes live without a theme edit.
+- Customer events. In the Shopify admin, open Customer events and review the custom pixels and app pixels. Shopify says adding and using custom pixels is unsupported by Shopify, and that compliance, code security and updates are your responsibility.
+- App embeds. In the theme editor, open the App embeds tab. An old embed can still be switched on.
+- Theme code. Search for the container's ID and for the vendor domains you do recognize. This finds the snippet that loads the container, which tells you Tag Manager is in play.
+
+## Confirm what actually loads
+
+The list in Tag Manager shows what is configured. The browser shows what runs. Open your storefront in a private window, open the developer tools, go to the Network tab, reload and filter by JS. Group what you see by domain. Check a product page, the cart, and the homepage, since different pages load different scripts. Any domain you cannot tie to a tag, a pixel, an embed or a theme file is the one to chase.
+
+Tracing a script to its app or theme file is covered step by step in [how to find which app added a script](/blog/find-which-shopify-app-added-a-script), and removing what is left behind is in [removing leftover app code](/blog/remove-leftover-app-code-shopify-theme).
+
+## What to do with what you find
+
+For each script, answer three questions. Who added it? Do you still use it? What can it see on the page? A script on a product page can read what is on that page, and one that also loads on pages with forms can read what customers type. Anything you cannot answer for is a candidate to remove. Remove it at its source: pause the tag in Tag Manager, delete the custom pixel, or switch off the embed. Editing the theme will not remove a script that is not in it.
+
+${vigilNote} It is built to read the rendered page as well as the theme, so scripts added at runtime, including ones loaded through a tag manager, are meant to show up in its findings.`,
+    faqs: [
+      {
+        q: `Why can't I find a script from Google Tag Manager in my theme code?`,
+        a: `The theme only holds the snippet that loads the container. The tags inside the container are managed in Tag Manager, so a search of the theme files will not find what they load.`,
+      },
+      {
+        q: `Can a Google Tag Manager container be added without editing the theme?`,
+        a: `Yes. Shopify's help center documents creating a Google Tag Manager custom pixel in Customer events, which does not require a change to your theme code.`,
+      },
+      {
+        q: `How do I see which scripts actually run on my storefront?`,
+        a: `Open the storefront in a private window, use the browser Network tab, filter by JS and group the results by domain. Then match each unfamiliar domain to a tag, a pixel, an app embed or a theme file.`,
       },
     ],
   },
