@@ -374,7 +374,7 @@ Apps add code in other ways. Shopify describes app embeds as app-provided elemen
 
 The list in Tag Manager shows what is configured. The browser shows what runs. Open your storefront in a private window, open the developer tools, go to the Network tab, reload and filter by JS. Group what you see by domain. Check a product page, the cart, and the homepage, since different pages load different scripts. Any domain you cannot tie to a tag, a pixel, an embed or a theme file is the one to chase.
 
-Tracing a script to its app or theme file is covered step by step in [how to find which app added a script](/blog/find-which-shopify-app-added-a-script), and removing what is left behind is in [removing leftover app code](/blog/remove-leftover-app-code-shopify-theme).
+Tracing a script to its app or theme file is covered step by step in [how to find which app added a script](/blog/find-which-shopify-app-added-a-script), and removing what is left behind is in [removing leftover app code](/blog/remove-leftover-app-code-shopify-theme). For an agency audit of every script on a client store, see [how to build a storefront script inventory](/blog/shopify-storefront-script-inventory).
 
 ## What to do with what you find
 
@@ -397,6 +397,70 @@ ${vigilNote} It is built to read the rendered page as well as the theme, so scri
       {
         q: `How do I see which scripts actually run on my storefront?`,
         a: `Open the storefront in a private window, use the browser Network tab, filter by JS and group the results by domain. Then match each unfamiliar domain to a tag, a pixel, an app embed or a theme file.`,
+      },
+    ],
+  },
+  {
+    slug: "shopify-storefront-script-inventory",
+    title: "How to Build a Script Inventory for a Shopify Store, Including Tag Manager Scripts",
+    seoTitle: "Shopify Storefront Script Inventory",
+    excerpt:
+      "A theme review misses scripts loaded through a tag manager, custom pixels and app embeds. Here is how agencies build a full inventory of what loads on a Shopify storefront, and which scanners help.",
+    metaDescription:
+      "Build a full script inventory for a Shopify store, including tag manager scripts a theme review misses. Which live storefront scanners to use, and a checklist.",
+    category: "Security",
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    author: "The Appnary Team",
+    readingMinutes: 6,
+    tags: ["Shopify security", "Third-party scripts", "Tag Manager", "Agencies"],
+    tldr: `A theme code review only finds scripts that live in theme files. To inventory everything, scan the live storefront: use your browser's Network tab or a page scanner for what loads, Google Tag Assistant for what your tag manager fires, and a tag auditing service such as ObservePoint for repeated crawls across many pages. Then tie each script to a source: theme file, app embed, custom pixel or tag.`,
+    body: `A theme review reads the theme files. Scripts loaded by Google Tag Manager, Shopify custom pixels and app embeds do not live in those files, so the review misses them. A script inventory for a client store has to start from what the live storefront loads, not from the code.
+
+## Which live storefront scanners to use
+
+Here is how the options differ. We have not tested the third-party tools; the descriptions are general or come from each tool's own pages.
+
+- Browser developer tools. Free. Open the storefront in a private window, open the Network tab, reload and filter by JS. It shows every script that actually loads, including ones a tag manager adds at runtime. It lists domains, not sources, so you do the matching.
+- Google Tag Assistant. Free, from Google. Connect it to the storefront to see which tags in a Tag Manager container fire on each page. Use it alongside the Network tab to tie runtime scripts to tags.
+- CrawlRaven's Shopify App Script Checker. Free. It reads the HTML of one storefront page and groups script tags by origin. It reads the page HTML only, so scripts injected after the page loads, including most tag manager scripts, will not appear.
+- ObservePoint. A paid tag auditing service. It crawls many pages of a site and reports the tags and scripts it finds on each, which suits agencies running repeated audits across client stores.
+- Vigil, our scanner. It is in development and cannot be installed today. It is built to read the rendered storefront as well as the theme, so runtime scripts appear with their source. Until it is live, use the tools above.
+
+For a one-off prelaunch check, the Network tab plus Tag Assistant covers it. For audits across many stores or pages, a crawling service saves time.
+
+## Build the inventory
+
+1. Pick the pages. At least the homepage, a collection page, a product page, the cart, and any page with a form. Different pages load different scripts.
+2. Record what loads. For each page, list every script domain from the Network tab. Do it once without consent given and once after accepting the cookie banner, since some tags only fire after consent.
+3. Record what is configured. Export or list the tags in each Tag Manager container, the custom pixels and app pixels in Customer events, and the switched-on items in the theme editor's App embeds tab.
+4. Match the two lists. Every domain that loads should tie to a theme file, an app embed, a pixel or a tag. Anything left over is the item to chase.
+5. Note an owner for each script: the app, the vendor or the person who added the tag.
+
+Tracing a single unknown script is covered in [how to find which app added a script](/blog/find-which-shopify-app-added-a-script), and Tag Manager specifics are in [how to find a script loaded through Google Tag Manager](/blog/find-script-loaded-by-google-tag-manager-shopify).
+
+## What to check for each script
+
+- Who added it, and is it still used?
+- Which pages it loads on. A script that also loads on pages with forms can read what customers type.
+- Whether it loads more scripts. A tag manager container or an ad pixel often does.
+- Where to switch it off: the tag, the pixel, the embed, or the theme file. Editing the theme will not remove a script that is not in it.
+
+Hand the client the inventory with an owner and a keep or remove decision for each line. Re-run it after any app is installed or removed.
+
+${vigilNote} It is built to read the rendered page as well as the theme, so scripts loaded through a tag manager are meant to show up in its findings.`,
+    faqs: [
+      {
+        q: `What do agencies use to scan a Shopify storefront for scripts that are not in the theme code?`,
+        a: `A live storefront check rather than a theme review: the browser Network tab for what loads, Google Tag Assistant for what a Tag Manager container fires, and for repeated audits across many pages, a tag auditing service such as ObservePoint. Page-HTML scanners such as CrawlRaven's checker are quick but miss scripts injected after the page loads. Vigil, our scanner, is built for this but is in development and cannot be installed yet.`,
+      },
+      {
+        q: `Why does a theme review miss some scripts?`,
+        a: `Scripts loaded by Google Tag Manager, Shopify custom pixels and some app embeds are not stored in the theme files, so reading the theme cannot find them. Only the live storefront shows them.`,
+      },
+      {
+        q: `Which pages should a Shopify script inventory cover?`,
+        a: `At least the homepage, a collection page, a product page, the cart and any page with a form, checked both before and after accepting the cookie banner, since some tags only fire after consent.`,
       },
     ],
   },
