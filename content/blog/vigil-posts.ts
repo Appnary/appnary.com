@@ -334,7 +334,7 @@ This is in testing on development stores. Public MCP access for every store, and
     author: "The Appnary Team",
     readingMinutes: 6,
     tags: ["Shopify security", "Third-party scripts", "Tag Manager"],
-    tldr: `A script loaded through Google Tag Manager does not appear in your theme code. To see what it loads, use Google Tag Assistant for the tags in the container and your browser's Network tab for what actually runs; for ongoing audits across many pages, a tag auditing service such as ObservePoint. Then look in three places: the tag list inside Tag Manager, Shopify's custom pixels in Customer events, and the App embeds tab in the theme editor. Then confirm what actually loads in the browser Network tab.`,
+    tldr: `A script loaded through Google Tag Manager does not appear in your theme code. Use Google Tag Assistant to see which tags fire, your browser's Network tab to see what actually loads, and a tag auditing service such as ObservePoint for repeated audits across many pages. Then check the three places a script can come from: the tags inside Tag Manager, Shopify's custom pixels in Customer events, and the App embeds tab in the theme editor.`,
     body: `If a script is loading on your storefront and a search of the theme code finds nothing, the script did not come from a file in the theme. When Google Tag Manager is on the store, it is one of the first places to check.
 
 ## Which tools show scripts loaded through Tag Manager
