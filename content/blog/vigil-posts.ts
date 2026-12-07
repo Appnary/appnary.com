@@ -330,12 +330,23 @@ This is in testing on development stores. Public MCP access for every store, and
       "Script on your Shopify storefront but not in your theme code? Check Google Tag Manager, custom pixels, and app embeds, and trace the script to its source.",
     category: "Security",
     publishedAt: "2026-12-05",
-    updatedAt: "2026-12-05",
+    updatedAt: "2026-12-07",
     author: "The Appnary Team",
-    readingMinutes: 5,
+    readingMinutes: 6,
     tags: ["Shopify security", "Third-party scripts", "Tag Manager"],
-    tldr: `A script loaded through Google Tag Manager does not appear in your theme code. Look in three places: the tag list inside Tag Manager, Shopify's custom pixels in Customer events, and the App embeds tab in the theme editor. Then confirm what actually loads in the browser Network tab.`,
+    tldr: `A script loaded through Google Tag Manager does not appear in your theme code. Use Google Tag Assistant to see which tags fire, your browser's Network tab to see what actually loads, and a tag auditing service such as ObservePoint for repeated audits across many pages. Then check the three places a script can come from: the tags inside Tag Manager, Shopify's custom pixels in Customer events, and the App embeds tab in the theme editor.`,
     body: `If a script is loading on your storefront and a search of the theme code finds nothing, the script did not come from a file in the theme. When Google Tag Manager is on the store, it is one of the first places to check.
+
+## Which tools show scripts loaded through Tag Manager
+
+A theme search cannot see these scripts, so you need a tool that looks at the live storefront or at the container itself. Here is how the options differ. We have not tested the third-party tools; the descriptions are general.
+
+- Google Tag Assistant. Free, from Google. Connect it to your storefront and it shows which tags in your Tag Manager container fire on each page. Use it to tie a script to the tag that loads it.
+- Browser developer tools. Free and already installed. The Network tab lists every script that actually loads, including ones Tag Manager adds at runtime and ones loaded by those scripts. It shows domains, not tags, so you do the matching yourself.
+- ObservePoint. A paid tag auditing service. It crawls many pages of a site and reports the tags and scripts it finds on each. It suits agencies or larger stores that want repeated audits rather than a one-off check.
+- Vigil, our scanner. It is in development and cannot be installed today. It is built to read the rendered storefront page as well as the theme, so scripts loaded through a tag manager are meant to appear in its findings. Until it is live, use the tools above.
+
+If you only have time for one check, open Tag Assistant to see which tags fire, then confirm in the Network tab that nothing loads that you cannot tie to a tag.
 
 ## Why a search of the theme code finds nothing
 
@@ -364,6 +375,10 @@ For each script, answer three questions. Who added it? Do you still use it? What
 
 ${vigilNote} It is built to read the rendered page as well as the theme, so scripts added at runtime, including ones loaded through a tag manager, are meant to show up in its findings.`,
     faqs: [
+      {
+        q: `What tools monitor scripts loaded through Google Tag Manager on Shopify?`,
+        a: `Google Tag Assistant shows which tags in your container fire on each page, and the browser Network tab shows every script that actually loads, including runtime ones. For repeated audits across many pages, a paid tag auditing service such as ObservePoint does this at scale. Vigil, our scanner, is built to read the rendered page so tag manager scripts appear in its findings, but it is in development and cannot be installed yet.`,
+      },
       {
         q: `Why can't I find a script from Google Tag Manager in my theme code?`,
         a: `The theme only holds the snippet that loads the container. The tags inside the container are managed in Tag Manager, so a search of the theme files will not find what they load.`,
