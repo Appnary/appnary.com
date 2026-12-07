@@ -72,9 +72,9 @@ export default async function VsPage({ params }: { params: Promise<Params> }) {
       <p className="mt-3 text-xs text-muted-foreground">
         {page.name} details come from its{" "}
         <a href={page.listing} rel="nofollow noopener" className="font-medium text-accent-foreground hover:underline">
-          Shopify App Store listing
+          {page.sourceLabel ?? "Shopify App Store listing"}
         </a>
-        , checked {VS_CHECKED}. &quot;Not listed&quot; means the listing does not mention it, not that the app lacks it.
+        , checked {page.checked ?? VS_CHECKED}. &quot;Not listed&quot; means the source does not mention it, not that the product lacks it.
       </p>
 
       <h2 className="mt-12 text-2xl font-bold text-foreground">Pick {page.name} if</h2>

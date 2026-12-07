@@ -4,7 +4,7 @@ Public landing site for **appnary.com** (Next.js, Railway). Workspace docs live 
 
 ## SEO
 
-- Pause new `/vs/` and `/alternatives/` pages until Google Search Console shows 40+ of the existing 88 sitemap URLs indexed (22 as of 26 Aug 2026). The freeze is also at the top of `SEO-GEO-PSEO-PLAN.md`.
+- The `/vs/` indexing gate is open (30 of 30 sitemap URLs indexed, 26 Nov 2026). Each new `/vs/` or `/alternatives/` page still needs the owner's go-ahead, and every competitor fact must come from a source we can link.
 - New page metadata goes through `withPageSeo()` in `lib/seo.ts`. That sets an HTTPS-apex canonical and page-specific Twitter tags.
 - Do not restore `public/robots.txt`. `app/robots.ts` must win (`Disallow: /api/`, allow `/api/llms.txt` and `/api/llms-full.txt`).
 - Do not add `AggregateRating` or review schema unless the ratings are real and public.
