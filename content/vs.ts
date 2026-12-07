@@ -1,4 +1,4 @@
-// Competitor facts come from each Shopify App Store listing, checked on CHECKED. Re-check before editing.
+// Competitor facts come from each Shopify App Store listing (or the vendor's own site where noted), checked on CHECKED. Re-check before editing.
 export const VS_CHECKED = "26 Nov 2026";
 
 export type VsRow = { label: string; vigil: string; other: string };
@@ -7,6 +7,10 @@ export type VsPage = {
   slug: string;
   name: string;
   listing: string;
+  /** Link text for `listing` when it is not a Shopify App Store listing. */
+  sourceLabel?: string;
+  /** Date this page's competitor facts were checked, when it differs from VS_CHECKED. */
+  checked?: string;
   title: string;
   description: string;
   intro: string;
@@ -103,6 +107,33 @@ export const VS_PAGES: VsPage[] = [
       "You want automatic nightly monitoring of the theme for malware and skimmers, with email or SMS alerts.",
     pickVigil:
       "You want a map of every external script and its source, key-leak checks, the option to switch a script off, or an agent-driven scan.",
+  },
+  {
+    slug: "cside",
+    name: "c/side",
+    listing: "https://cside.com/pricing",
+    sourceLabel: "website and pricing page",
+    checked: "7 Dec 2026",
+    title: "Vigil vs c/side for Shopify script monitoring | Appnary",
+    description:
+      "c/side monitors every script in real visitor sessions on any site. Vigil is built for Shopify: it names the theme file or app behind each script and flags leaked keys. How they differ.",
+    intro:
+      "c/side is client-side security for any website, aimed at payment-page compliance and script attacks. Vigil is a Shopify app that maps each external script to the theme file or app that added it. Both look past the theme code to what runs in the browser.",
+    otherSummary:
+      "Per its website, c/side installs as one script tag in the page head and watches what scripts do as they run in real visitor sessions. It says it automates PCI DSS 4.0.1 requirements 6.4.3 (script inventory) and 11.6.1 (change monitoring), and detects Magecart-style skimming, formjacking and data exfiltration. Its pricing page lists script blocking. It is not specific to Shopify, and we found no Shopify App Store listing. Script security plans: Free (up to 2,000 pageviews a month), Business $99/month (up to 100,000 payment page views, 14-day trial), Enterprise custom.",
+    rows: [
+      row(0, "Live. Installs as a script tag on any site, not through the Shopify App Store"),
+      row(1, "Inventories scripts as they run in visitor sessions. The site does not say it names the Shopify app or theme file behind each one"),
+      row(2, "Not listed"),
+      row(3, "Lists script blocking on its pricing page"),
+      row(4, "Not listed"),
+      row(5, "Yes. Skimming, formjacking and data exfiltration are core features"),
+      row(6, "Free up to 2,000 pageviews a month, Business $99/month, Enterprise custom"),
+    ],
+    pickOther:
+      "You need PCI DSS 6.4.3 and 11.6.1 coverage for payment pages, runtime monitoring of every script in real sessions, or you run sites beyond Shopify.",
+    pickVigil:
+      "You run Shopify stores and want to know which app or theme file added each script, check the theme for leaked keys, or switch a script off from inside Shopify.",
   },
 ];
 

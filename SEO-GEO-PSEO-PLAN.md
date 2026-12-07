@@ -1,6 +1,6 @@
 # Appnary SEO/GEO/pSEO Action Plan
 **Date:** July 27, 2026
-**Status:** Pause new pSEO — do not add `/vs/` or `/alternatives/` pages until GSC indexed count is 40+ of the existing sitemap (22 of 88 as of 26 Aug 2026).
+**Status:** Indexing gate open (30 of 30 sitemap URLs indexed, 26 Nov 2026). New `/vs/` or `/alternatives/` pages need the owner's go-ahead.
 
 ---
 
