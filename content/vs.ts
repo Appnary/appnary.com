@@ -137,5 +137,6 @@ export const VS_PAGES: VsPage[] = [
   },
 ];
 
+// Adding a slug? Also add it to the /vs/ redirect allowlist in next.config.ts, or the page 308s to /vigil.
 export const VS_SLUGS = VS_PAGES.map((p) => p.slug);
 export const getVsPage = (slug: string) => VS_PAGES.find((p) => p.slug === slug);
