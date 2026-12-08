@@ -225,13 +225,26 @@ ${vigilNote} It does not replace this review, because it does not read staff acc
       "Anyone can read your Shopify theme code. Check for leaked API keys and tokens, learn which ones are safe, and rotate any that are not.",
     category: "Security",
     publishedAt: "2026-10-14",
+    updatedAt: "2026-12-08",
     author: "The Appnary Team",
-    readingMinutes: 5,
+    readingMinutes: 6,
     tags: ["Shopify security", "API keys", "Theme code"],
-    tldr: `Anything in the storefront theme can be read by any visitor. Search it for access tokens and secret-looking strings. Storefront API tokens and pixel IDs are meant to be public. Admin API tokens and shared secrets are not, and must be rotated if they were ever exposed.`,
+    tldr: `To check the rest of a theme for exposed keys, search it for token and secret strings and the shpat_ prefix, then run a secret scanner over the theme files: the open-source shopify-theme-guard checks themes for hardcoded secrets, and Shopify's own docs list what counts as a committed secret. Anything in the storefront theme can be read by any visitor. Storefront API tokens and pixel IDs are meant to be public. Admin API tokens and shared secrets are not, and must be rotated if they were ever exposed.`,
     body: `A Shopify theme is sent to every visitor's browser. Liquid runs on Shopify's servers, but what it outputs, and every JavaScript file in the theme assets, is readable by anyone who opens developer tools. A secret pasted into a theme is not a secret.
 
 It happens more than it should. A developer tests an integration, pastes a token into a snippet, and moves on. An agency hard-codes a key so a feature works. An old app leaves its configuration behind.
+
+## Which scanner to use
+
+You found one key and want to know whether there are more. Download the theme, then check it with a scanner. The descriptions below come from each tool's own pages, and we have not tested them.
+
+- Search in the theme editor. Free and already there. Search for token, secret, api_key, apikey, password, bearer and the prefix shpat_. It only sees theme files, not values an app injects into the live page.
+- [shopify-theme-guard](https://github.com/Creative-Source-Graphics-LLC/shopify-theme-guard). An open-source tool on GitHub (MIT licence). It describes itself as flagging hardcoded secrets, unescaped customer input and unpinned scripts in a Shopify theme. Run it over a downloaded copy of the theme.
+- Nuclei with its [Shopify app secret template](https://github.com/projectdiscovery/nuclei-templates/blob/main/http/exposures/tokens/shopify/shopify-app-secret.yaml). Nuclei is an open-source scanner. The template requests a URL and looks for a shpss_ app secret in the page body, so it can catch a value an app injected, but it checks one page and one secret format.
+- Shopify's guidance. Shopify's developer docs have pages on [keeping secrets out of shipped code](https://shopify.dev/docs/apps/build/security/credentials-and-data/keep-secrets-out-of-shipped-code-and-logs) and on its [committed secret check](https://shopify.dev/docs/apps/build/security/app-security-checks/committed-secret). They explain what Shopify treats as a leaked secret.
+- Vigil, our scanner. It is in development and cannot be installed today. Until it is live, use the options above.
+
+Use a file scanner for the theme and a live URL check for the rendered page. Neither tells you whether a key is still valid, so rotate anything you find, as below.
 
 ## What is fine to have in a theme
 
@@ -261,6 +274,10 @@ Search the theme after every developer or agency change, and before you hand a t
 
 ${vigilNote} It flags secret-looking strings in theme code and embeds and names the file, without showing the secret itself.`,
     faqs: [
+      {
+        q: `I found an API key in my published theme. Which scanner should I use to check the rest of the theme?`,
+        a: `Search the theme code for token, secret, api_key and the prefix shpat_, then run a secret scanner over a downloaded copy: the open-source shopify-theme-guard describes flagging hardcoded secrets in Shopify themes, and Nuclei has a template that looks for a Shopify app secret in a live page. Rotate any key you find. Vigil, our scanner, is in development and cannot be installed yet.`,
+      },
       {
         q: `Can visitors really read my Shopify theme code?`,
         a: `They can read everything the theme sends to the browser, which includes JavaScript files and the rendered HTML. Server-side Liquid logic is not visible, but anything it outputs is.`,
