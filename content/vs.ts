@@ -135,6 +135,33 @@ export const VS_PAGES: VsPage[] = [
     pickVigil:
       "You run Shopify stores and want to know which app or theme file added each script, check the theme for leaked keys, or switch a script off from inside Shopify.",
   },
+  {
+    slug: "crawlraven",
+    name: "CrawlRaven",
+    listing: "https://crawlraven.com/tools/shopify-app-script-checker",
+    sourceLabel: "Shopify App Script Checker page",
+    checked: "8 Dec 2026",
+    title: "Vigil vs CrawlRaven Shopify App Script Checker | Appnary",
+    description:
+      "CrawlRaven's free checker groups the script tags in one page's HTML by origin. Vigil names the theme file or app behind each script, reads the rendered page and flags leaked keys. How they differ.",
+    intro:
+      "CrawlRaven's Shopify App Script Checker is a free way to see what a page's HTML loads. Vigil is a Shopify app that maps every external script to the theme file or app that added it, and adds key-leak checks. The checker is live today. Vigil is not yet.",
+    otherSummary:
+      "Per its page, the Shopify App Script Checker is a free tool that needs no account. You paste a product or collection URL and it reads that page's HTML, sorts each script tag into theme, Shopify platform, app and third-party, flags async, defer and blocking scripts, sizes up to 30 files, and lists the legacy ScriptTag URLs. It names app embed blocks and theme app extensions. It does not run JavaScript, so scripts another script injects at runtime are not counted, and it reads one URL per run. The page shows a daily limit on checks. CrawlRaven itself is a paid Search Console and GA4 platform. Plans: 7-day free trial, then from $29/month for one site, per its pricing page.",
+    rows: [
+      row(0, "Live. The checker is free and needs no account"),
+      row(1, "Groups script tags in one page's HTML by origin and names app embeds. It does not run JavaScript, so runtime-injected scripts are not counted"),
+      row(2, "Not listed"),
+      row(3, "No. It reports and explains how to remove each group"),
+      row(4, "Not listed for the checker. Its paid platform lists MCP access for its SEO tools"),
+      row(5, "Not a security tool. It counts and sizes scripts"),
+      row(6, "Checker: free, with a daily limit. Platform: from $29/month after a 7-day trial"),
+    ],
+    pickOther:
+      "You want a free, instant read of what one page's HTML loads, with sizes and loading flags, and you want it today without signing up.",
+    pickVigil:
+      "You need scripts that only appear in the rendered page, a file or app name for each one, a leaked-key check, or a way to switch a script off or run the scan from an AI agent. Vigil is in development, so use the checker until it is live.",
+  },
 ];
 
 // Adding a slug? Also add it to the /vs/ redirect allowlist in next.config.ts, or the page 308s to /vigil.

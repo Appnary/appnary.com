@@ -105,7 +105,7 @@ ${vigilNote} It is built to name the theme file or app behind each external scri
 
 Before you switch off any app embed, you want a list of what loads and who added it. Start with a free scanner you paste a storefront URL into, then check its list against your browser's developer tools. Here is how the options differ. The descriptions below come from each tool's own pages, and we have not tested them.
 
-- CrawlRaven's Shopify App Script Checker. Free. It reads the HTML of one storefront page and lists the script tags grouped by origin: theme assets, Shopify platform code, app scripts and third-party hosts. It reads the page HTML only, so scripts that are injected after the page loads will not appear.
+- CrawlRaven's Shopify App Script Checker. Free. It reads the HTML of one storefront page and lists the script tags grouped by origin: theme assets, Shopify platform code, app scripts and third-party hosts. It reads the page HTML only, so scripts that are injected after the page loads will not appear. [How it compares with Vigil](/vs/crawlraven).
 - Store Auditor. Describes itself as matching each script to the specific app that loaded it, using a fingerprint database. Use it when you want an app name per script rather than a grouping.
 - Browser developer tools. Free and already installed. The Network tab shows what actually loads, including scripts added at runtime. It lists domains, not apps, so you do the matching yourself, as in the steps below.
 - Vigil, our scanner. It is in development and cannot be installed today. It is built to tie each external script to a theme file or an app name and to read the rendered page, so runtime scripts show up. Until it is live, use one of the tools above.
