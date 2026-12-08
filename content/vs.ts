@@ -162,6 +162,33 @@ export const VS_PAGES: VsPage[] = [
     pickVigil:
       "You need scripts that only appear in the rendered page, a file or app name for each one, a leaked-key check, or a way to switch a script off or run the scan from an AI agent. Vigil is in development, so use the checker until it is live.",
   },
+  {
+    slug: "siteguarding",
+    name: "SiteGuarding Store Scanner",
+    listing: "https://www.siteguarding.com/en/store-scanner",
+    sourceLabel: "Store Scanner page",
+    checked: "8 Dec 2026",
+    title: "Vigil vs SiteGuarding Store Scanner for Shopify | Appnary",
+    description:
+      "SiteGuarding Store Scanner is a read-only Shopify scanner for scripts, skimmers, leftovers and leaked keys. Vigil adds switching a script off and an AI agent interface. A fact-checked comparison.",
+    intro:
+      "SiteGuarding Store Scanner is the closest live app to what Vigil aims to do: it reads the storefront and the theme and reports what it finds. Vigil differs in that it can switch a flagged script off, with your approval, and runs from an AI agent. SiteGuarding is on the App Store today. Vigil is not yet.",
+    otherSummary:
+      "Per its page, SiteGuarding Store Scanner opens your pages in a real browser and reads your theme files through the Shopify API. It lists every external domain with the provider and app behind its scripts, flags injected scripts, card skimmers, fake payment forms and checkout redirects, tracks theme file changes, finds leftovers of removed apps and secrets left in code, and checks outdated JavaScript libraries and your domain's email records. It is read-only: it does not change or repair the theme, and it asks for one permission, read access to theme files. It cannot look inside Shopify's checkout pages, and the page says a scan reports what its browser saw on the pages it checked. Plans, billed through Shopify: Free, Starter $19/month, Pro $49/month, Business $99/month, with a 14-day trial on paid plans.",
+    rows: [
+      row(0, "Live on the Shopify App Store. Page last updated 25 Nov 2026"),
+      row(1, "Yes. Lists every external domain and the app behind its scripts, from a real browser scan"),
+      row(2, "Yes. Secrets left in theme files or pages"),
+      row(3, "No. It is read-only and tells you what to fix and where"),
+      row(4, "Not listed. Alerts by email, Slack and Shopify Flow"),
+      row(5, "Yes. Injected scripts, skimmers, fake payment forms and checkout redirects"),
+      row(6, "Free, Starter $19/month, Pro $49/month, Business $99/month"),
+    ],
+    pickOther:
+      "You want a live, read-only scanner now, with skimmer and checkout-redirect checks, theme change history, alerts to Slack or Shopify Flow, and a free plan.",
+    pickVigil:
+      "You want to switch a flagged script off from inside Shopify and undo it, or run the scan from an AI agent over MCP. Vigil is in development, so use SiteGuarding until it is live.",
+  },
 ];
 
 // Adding a slug? Also add it to the /vs/ redirect allowlist in next.config.ts, or the page 308s to /vigil.
