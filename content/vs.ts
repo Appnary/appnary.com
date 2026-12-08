@@ -189,6 +189,32 @@ export const VS_PAGES: VsPage[] = [
     pickVigil:
       "You want to switch a flagged script off from inside Shopify and undo it, or run the scan from an AI agent over MCP. Vigil is in development, so use SiteGuarding until it is live.",
   },
+  {
+    slug: "ghostcode",
+    name: "GhostCode",
+    listing: "https://apps.shopify.com/ghost-code",
+    checked: "8 Dec 2026",
+    title: "Vigil vs GhostCode for Shopify leftover app code | Appnary",
+    description:
+      "GhostCode traces leftover code from uninstalled apps to the app, file and line and cleans it in a theme copy. Vigil maps every external script and flags leaked keys. A fact-checked comparison.",
+    intro:
+      "GhostCode is built around leftover code from uninstalled apps and the March 2027 end of script tags. Vigil is broader on what is running now: every external script, the theme file or app behind it, and leaked keys. GhostCode is on the App Store today. Vigil is not yet.",
+    otherSummary:
+      "Per its Shopify listing, GhostCode (developer Alpenglow Software LLC, launched 30 April 2026) reads your live storefront and theme to show leftover code from uninstalled apps, traced to the app, file and line, what each app costs in page speed, and which apps may stop working when Shopify ends script tags on 1 March 2027. It flags known malicious scripts, can remove leftover code in a copy of your theme that you preview and publish yourself, and rescans on a schedule with email alerts. Plans: Free (2 manual scans a month, up to 5 findings in full), Standard $9/month, Professional $29/month or $250/year, with a 7-day trial on paid plans. The listing shows 0 reviews.",
+    rows: [
+      row(0, "Live on the Shopify App Store"),
+      row(1, "Traces leftover code from uninstalled apps to the app, file and line. The listing does not describe a full inventory of external scripts"),
+      row(2, "Not listed"),
+      row(3, "Removes leftover code in a copy of the theme that you preview and publish. Does not switch scripts off on the live storefront"),
+      row(4, "Not listed. The listing mentions asking Sidekick about scan results"),
+      row(5, "Flags known malicious scripts. Not described as a full malware or skimmer scan"),
+      row(6, "Free, Standard $9/month, Professional $29/month"),
+    ],
+    pickOther:
+      "Your main job is cleaning up leftover code from uninstalled apps, you want page-speed cost per app and a check for script tags ending in March 2027, and you want to install it today.",
+    pickVigil:
+      "You want every external script on the storefront mapped to its file or app, leaked keys flagged, or a script switched off with an undo, or you want to run the scan from an AI agent. Vigil is in development, so use GhostCode until it is live.",
+  },
 ];
 
 // Adding a slug? Also add it to the /vs/ redirect allowlist in next.config.ts, or the page 308s to /vigil.
