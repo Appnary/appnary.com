@@ -92,7 +92,7 @@ export default function VigilMcpDocsPage() {
           <strong>Gemini CLI:</strong> run <code className="text-sm">gemini mcp add -t http vigil {MCP_URL}</code>, then <code className="text-sm">/mcp auth vigil</code> inside Gemini.
         </li>
         <li>
-          <strong>OpenCode:</strong> sign-in does not work in OpenCode 2.0 yet. Use an agent token (below): <code className="text-sm">opencode mcp add vigil --url {MCP_URL} --header &quot;Authorization=Bearer YOUR_TOKEN&quot;</code>.
+          <strong>OpenCode:</strong> sign-in does not work in OpenCode 2.0 yet, so it cannot connect to Vigil. Use one of the other agents above.
         </li>
         <li>
           <strong>Any other AI agent</strong> (VS Code, Windsurf, Gemini CLI, and others): add a remote or HTTP MCP server with the URL. If the client takes JSON, use the one below.
@@ -112,22 +112,6 @@ export default function VigilMcpDocsPage() {
         client, and the turn-off choice. Turn-off is off unless you tick it. Wrong store? Click Choose another store
         and enter its <code className="text-sm">myshopify.com</code> domain.
       </p>
-
-      <h2 className="mt-14 text-2xl font-bold text-foreground">Bearer token fallback</h2>
-      <p className="mt-4 text-foreground/80">
-        If a client cannot sign in, create an agent token in Vigil, on the Agent page. The token is shown once.
-        Creating a new token stops the old one. Send it as a header:
-      </p>
-      <pre className="mt-4 overflow-x-auto rounded-lg bg-foreground/5 p-4 text-sm">
-        <code>{`{
-  "mcpServers": {
-    "vigil": {
-      "url": "${MCP_URL}",
-      "headers": { "Authorization": "Bearer YOUR_TOKEN" }
-    }
-  }
-}`}</code>
-      </pre>
 
       <h2 className="mt-14 text-2xl font-bold text-foreground">Tools</h2>
       <div className="mt-4 overflow-x-auto">
@@ -155,29 +139,29 @@ export default function VigilMcpDocsPage() {
 
       <h2 className="mt-14 text-2xl font-bold text-foreground">Read-only by default</h2>
       <p className="mt-4 text-foreground/80">
-        A new connection, or a new token, can read and scan but cannot change the storefront. To let it turn a
-        script off, tick Allow turn off during sign-in, or on the Agent page when you create a token. If an
-        agent tries <code className="text-sm">block_host</code> or <code className="text-sm">unblock_host</code>
+        A new connection can read and scan but cannot change the storefront. To let it turn a
+        script off, tick Allow turn off during sign-in. To change it later, revoke the connection on the Agent page
+        and connect again. If an agent tries <code className="text-sm">block_host</code> or <code className="text-sm">unblock_host</code>
         without that permission, it gets a message that says where to enable it.
       </p>
 
       <h2 className="mt-14 text-2xl font-bold text-foreground">Rate limits</h2>
       <p className="mt-4 text-foreground/80">
-        Limits apply per connection or token, per minute, as listed above. Past the limit, the server returns
+        Limits apply per connection, per minute, as listed above. Past the limit, the server returns
         HTTP 429 with a <code className="text-sm">Retry-After</code> header and a message with the seconds to
         wait. A well-behaved client waits and retries once.
       </p>
 
       <h2 className="mt-14 text-2xl font-bold text-foreground">Revoke a connection</h2>
       <p className="mt-4 text-foreground/80">
-        In Vigil, open Agent, then Connected apps, then Revoke. Access stops at once. Uninstalling Vigil deletes
-        every token and connection for the store.
+        In Vigil, open Agent, then Connected agents, then Revoke. Access stops at once. Uninstalling Vigil deletes
+        every connection for the store.
       </p>
 
       <h2 className="mt-14 text-2xl font-bold text-foreground">Security notes</h2>
       <ul className="mt-4 list-disc space-y-3 pl-6 text-foreground/80">
-        <li>Tokens are stored hashed. Vigil never shows a token again after it is created.</li>
-        <li>Each token and connection works for one store only.</li>
+        <li>There is no token to copy or leak. Each connection is created by a Shopify sign-in and can be revoked.</li>
+        <li>Each connection works for one store only.</li>
         <li>Vigil asks Shopify for theme read access only. It reads no customer or order records. It keeps only the name or email of the staff member who connects a client.</li>
       </ul>
     </article>
