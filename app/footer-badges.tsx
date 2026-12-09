@@ -1326,6 +1326,21 @@ export function FooterBadges(): ReactNode {
           <a href="https://super-launch.app" target="_blank" rel="noopener noreferrer">
             <img src="https://super-launch.app/badge/badge_dark.svg" alt="Featured on Super Launch" width="200" height="54" loading="lazy" decoding="async" />
           </a>
+          <a
+            href="https://launchkoala.com"
+            target="_blank"
+            rel="noopener"
+            aria-label="Featured on LaunchKoala"
+            style={{ display: "inline-block", textDecoration: "none" }}
+          >
+            <img
+              src="https://launchkoala.com/brand-new/badges/launchkoala-featured-badge.svg"
+              alt="Featured on LaunchKoala"
+              width="240"
+              height="64"
+              style={{ display: "block", maxWidth: "100%", height: "auto" }}
+            />
+          </a>
     </>
   );
 }
