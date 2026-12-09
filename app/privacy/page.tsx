@@ -31,7 +31,7 @@ export default function PrivacyPage() {
           <li>a fingerprint (hash) of each theme file, so a scan can tell what changed since the last one;</li>
           <li>storefront HTML from a live-page scan, kept in a cache for up to 60 minutes (the last good copy for up to 7 days);</li>
           <li>a log of scans and changes;</li>
-          <li>agent tokens, stored only as hashes. The plain token is shown once;</li>
+          <li>Vigil API tokens, stored only as hashes. The plain token is shown once;</li>
           <li>for each AI connection, the name of the client, the name or email of the Shopify staff member who connected it, and hashed access and refresh tokens. Access tokens last 1 hour and refresh tokens 30 days. The Shopify token from that sign-in is not kept.</li>
         </ul>
         <p>
