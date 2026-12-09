@@ -34,10 +34,6 @@ const homeFaqs = [
     q: "What are the other waitlists for?",
     a: "Sync and Backup are future apps. Each has a public signup count. After Vigil ships, we build the future app with more signups. Backup stays last because that category is already crowded.",
   },
-  {
-    q: "What happened to Pixel Tracker?",
-    a: "We stopped it. It was never published. The site now follows Vigil, Sync, and Backup.",
-  },
 ];
 
 const faqJsonLd = {

@@ -41,11 +41,6 @@ const milestones = [
     body: "Started as a side project to scratch our own itch with Shopify analytics.",
   },
   {
-    date: "Q3 2026",
-    title: "Pixel Tracker stopped",
-    body: "We deleted the unpublished pixel app and left that review.",
-  },
-  {
     date: "Q4 2026",
     title: "Vigil in development",
     body: "Security scanner first. Sync and Backup stay on public waitlists.",

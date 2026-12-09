@@ -8,7 +8,7 @@ Public landing site for **appnary.com** (Next.js, Railway). Workspace docs live 
 - New page metadata goes through `withPageSeo()` in `lib/seo.ts`. That sets an HTTPS-apex canonical and page-specific Twitter tags.
 - Do not restore `public/robots.txt`. `app/robots.ts` must win (`Disallow: /api/`, allow `/api/llms.txt` and `/api/llms-full.txt`).
 - Do not add `AggregateRating` or review schema unless the ratings are real and public.
-- Do not add `SoftwareApplication.installUrl` until `https://apps.shopify.com/pixel-tracker` returns 200.
+- Do not add `SoftwareApplication.installUrl` until Vigil is Published on the Shopify App Store.
 - Do not add Compare to the main nav. Footer and in-page links are enough.
 - Canonicals are HTTPS apex only (`https://appnary.com/...`).
 
