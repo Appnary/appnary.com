@@ -1303,9 +1303,6 @@ export function FooterBadges(): ReactNode {
           <a href="https://startupog.com" target="_blank" rel="noopener">
             <img src="https://startupog.com/startupog-badge-wide.webp" alt="Featured on StartupOG" width="250" height="54" loading="lazy" decoding="async" />
           </a>
-          <a href="https://super-launch.app" target="_blank" rel="noopener noreferrer">
-            <img src="https://super-launch.app/badge/badge_dark.svg" alt="Featured on Super Launch" width="200" height="54" loading="lazy" decoding="async" />
-          </a>
           <a
             href="https://launchkoala.com"
             target="_blank"
