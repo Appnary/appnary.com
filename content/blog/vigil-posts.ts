@@ -305,12 +305,12 @@ ${vigilNote} It flags secret-looking strings in theme code and embeds and names 
     author: "The Appnary Team",
     readingMinutes: 4,
     tags: ["MCP", "Shopify security", "AI agents", "Vigil"],
-    tldr: `Vigil exposes its store scan over MCP, so an agent can ask for a scan and get structured findings back: the script, its source, and why it was flagged. This is in testing on development stores. The merchant still decides what to turn off.`,
+    tldr: `Vigil exposes its store scan over MCP, so an agent can ask for a scan and get structured findings back: the script, its source, and why it was flagged. You connect by signing in with Shopify, and it is part of the paid plan. The merchant still decides what to turn off.`,
     body: `MCP, the Model Context Protocol, is a way for an AI agent to call tools in another system. A store scanner is a good fit: the agent asks for a scan, and the scanner returns findings in a form the agent can read.
 
 ## What the agent can ask for
 
-Vigil's MCP tools are scan_store, warm_live_page, block_host, unblock_host, and list_blocked_hosts. Each connection is made by a Shopify sign-in and works for one store only. You can revoke it at any time.
+Vigil's MCP tools are scan_store, warm_live_page, block_host, unblock_host, and list_blocked_hosts. Each connection is made by a Shopify sign-in and works for one store only. You can revoke it at any time. If a scan could not read the theme, it says the scan is incomplete instead of returning an empty list that looks clean.
 
 - scan_store returns findings for the published theme, app embeds, app blocks, and external frames.
 - warm_live_page loads the rendered storefront so scripts added at runtime can be seen.
@@ -326,7 +326,7 @@ An agent can read the findings and draft a plan. The decision to turn a script o
 
 ## Where this stands
 
-This is in testing on development stores. Public MCP access for every store, and the Shopify App Store listing, are planned and not available. If you want a manual version of the same check today, start with [how to find which app added a script](/blog/find-which-shopify-app-added-a-script).
+You connect from Claude, ChatGPT, Codex, Cursor, or any MCP client by signing in with Shopify, and it is part of the paid Vigil plan. The Shopify App Store listing is not available yet. If you want a manual version of the same check today, start with [how to find which app added a script](/blog/find-which-shopify-app-added-a-script).
 
 [Read the Vigil notes](/docs) or [join the waitlist](/vigil#waitlist). There is no install link until Shopify approves the app.`,
     faqs: [
@@ -340,7 +340,7 @@ This is in testing on development stores. Public MCP access for every store, and
       },
       {
         q: `Can I use this today?`,
-        a: `Only in testing on development stores with a per-store token. Public access and the App Store listing are planned.`,
+        a: `Vigil is not on the Shopify App Store yet. The MCP server itself works by signing in with Shopify, and agent access is part of the paid plan.`,
       },
     ],
   },

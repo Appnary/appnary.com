@@ -166,7 +166,7 @@ export default async function VigilPage() {
       <section className="mx-auto max-w-3xl px-6 pb-16">
         <h2 className="text-2xl font-bold text-foreground">Run it from an agent</h2>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          The same scan is available over MCP with a per-store token while Vigil is in testing. An agent asks Vigil to scan the store and gets the findings back as structured data: script, source, and why it was flagged. The merchant still decides what to turn off.
+          The same scan is available over MCP. You sign in with Shopify from Claude, ChatGPT, Codex, Cursor, or any MCP client; there is no token to copy. Agent access is part of the paid plan. An agent asks Vigil to scan the store and gets the findings back as structured data: script, source, and why it was flagged. The merchant still decides what to turn off.
         </p>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
           Version 1 does not read customer records or order contents. Vigil is in beta on development stores. It is not on the App Store yet.
