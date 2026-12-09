@@ -26,9 +26,8 @@ const entries: ChangelogEntry[] = [
   {
     version: "2.0.0",
     date: "2026-10-06",
-    title: "Vigil replaces Pixel Tracker",
+    title: "Appnary focuses on Vigil",
     changes: [
-      "Pixel Tracker is retired and is not coming to the App Store",
       "Vigil, a Shopify security scanner, is in development with a waitlist",
       "Sync and Backup have public waitlists and are not in development",
     ],

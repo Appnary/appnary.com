@@ -91,10 +91,10 @@ assert.equal(prefersMarkdown(null), false);
 
 const { htmlToMarkdown } = load("../lib/html-to-markdown.ts");
 const markdown = htmlToMarkdown(
-  "<!doctype html><html><head><title>Pixel Tracker</title></head><body><nav>Skip</nav><main><h1>Pixel Tracker</h1><p>Connects ad pixels.</p><ul><li><a href=\"/docs\">Docs</a></li></ul></main><footer>Footer</footer></body></html>",
+  "<!doctype html><html><head><title>Vigil</title></head><body><nav>Skip</nav><main><h1>Vigil</h1><p>Scans Shopify stores.</p><ul><li><a href=\"/docs\">Docs</a></li></ul></main><footer>Footer</footer></body></html>",
 );
-assert.equal(markdown.startsWith("# Pixel Tracker"), true);
-assert.match(markdown, /Connects ad pixels/);
+assert.equal(markdown.startsWith("# Vigil"), true);
+assert.match(markdown, /Scans Shopify stores/);
 assert.match(markdown, /\[Docs\]\(\/docs\)/);
 assert.equal(markdown.includes("Skip"), false);
 assert.equal(markdown.includes("Footer"), false);

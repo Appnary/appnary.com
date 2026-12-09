@@ -1116,9 +1116,6 @@ export function FooterBadges(): ReactNode {
           <a href="https://mydirs.com" target="_blank" rel="noopener" className="text-sm text-muted-foreground">
             MyDirs
           </a>
-          <a href="https://1000ai.best/projects/appnary-pixel-tracker?utm_source=badge" target="_blank" rel="noopener noreferrer">
-            <img src="https://1000ai.best/images/badges/featured-on-light.svg" alt="Featured on 1000 AI" style={{ height: "44px", width: "auto" }} loading="lazy" decoding="async" />
-          </a>
           <a href="https://1000tools.best/projects/appnary-7968?utm_source=badge" target="_blank" rel="noopener noreferrer">
             <img src="https://1000tools.best/images/badges/featured-on-light.svg" alt="Featured on 1000 Tools" style={{ height: "44px", width: "auto" }} loading="lazy" decoding="async" />
           </a>
@@ -1172,9 +1169,6 @@ export function FooterBadges(): ReactNode {
           </a>
           <a href="https://smolspot.com/projects/appnary?utm_source=badge" target="_blank" rel="noopener noreferrer">
             <img src="https://smolspot.com/smolspot/images/badges/featured-on-light.svg" alt="Featured on Smol Spot" style={{ height: "44px", width: "auto" }} loading="lazy" decoding="async" />
-          </a>
-          <a href="https://strategic-flow-audit.replit.app/directory/appnary-pixel-tracker-10015" target="_blank" rel="noopener">
-            <img src="https://strategic-flow-audit.replit.app/api/directory/badge/203/dark.svg" alt="Listed on ToolIndex" width="200" height="44" loading="lazy" decoding="async" />
           </a>
           <a
             href="https://submitforbacklinks.com/badge/7f-q8VT0N3g921TDeok6KET8?ref=badge"
@@ -1305,12 +1299,6 @@ export function FooterBadges(): ReactNode {
           </a>
           <a href="https://nav4ai.com/" target="_blank" rel="noopener" className="text-sm text-muted-foreground">
             Featured on nav4ai.com
-          </a>
-          <a href="https://launchaijam.com/tool/appnary-pixel-tracker" target="_blank" rel="noopener">
-            <img src="https://launchaijam.com/api/badge?slug=appnary" alt="Featured on launchaijam.com" style={{ height: "54px", width: "auto" }} loading="lazy" decoding="async" />
-          </a>
-          <a href="https://indielaunch.dev/products/pixel-tracker/preview" target="_blank" rel="noopener" className="text-sm text-muted-foreground">
-            Featured on indielaunch.dev
           </a>
           <a href="https://dirpilot.com/tools?ref=badge-hangar" target="_blank" rel="noopener">
             <img src="https://dirpilot.com/badges/hangar-light.svg" alt="Live on DirPilot" width="250" height="54" loading="lazy" decoding="async" />

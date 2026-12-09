@@ -9,7 +9,7 @@ alwaysApply: true
 - Use `withPageSeo()` from `lib/seo.ts` on every page. Do not ship a page that inherits the root "Get early access" Twitter card.
 - Do not restore `public/robots.txt`. `app/robots.ts` must win.
 - No fabricated `AggregateRating` or review stars.
-- No `installUrl` while `apps.shopify.com/pixel-tracker` is 404.
+- No `installUrl` until Vigil is Published on the Shopify App Store.
 - Do not add Compare to the main nav.
 
 ```ts
