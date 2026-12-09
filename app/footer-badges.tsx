@@ -98,14 +98,6 @@ export function FooterBadges(): ReactNode {
               decoding="async"
             />
           </a>
-          <a
-            href="https://directoryhunt.org"
-            target="_blank"
-            rel="noopener"
-            className="text-sm text-muted-foreground"
-          >
-            Directory Hunt
-          </a>
           <a href="https://newtools.site/item/appnary" target="_blank" rel="noopener noreferrer">
             <img
               src="https://newtools.site/badges/newtool-light.png"
@@ -936,16 +928,6 @@ export function FooterBadges(): ReactNode {
               decoding="async"
             />
           </a>
-          <a href="https://smartees.tech/t/appnary" target="_blank" rel="noopener">
-            <img
-              src="https://smartees.tech/badge/smartees-listed-dark.svg"
-              alt="Featured on Smartees"
-              width="184"
-              height="44"
-              loading="lazy"
-              decoding="async"
-            />
-          </a>
           <a href="https://mydentify.com/" aria-label="Listed on Mydentify">
             <img
               src="https://mydentify.com/badges/listed-on-mydentify.svg"
@@ -1121,9 +1103,6 @@ export function FooterBadges(): ReactNode {
           </a>
           <a href="https://abizdirectory.com/" target="_blank" rel="noopener" className="text-sm text-muted-foreground">
             Abiz Web Directory
-          </a>
-          <a href="https://ai-webcatalog.space/r/071a6205cd3664f6c6a0f964b2a19a3f" target="_blank" rel="sponsored noopener" title="AI Webcatalog">
-            <img src="https://ai-webcatalog.space/badges/badge-dark-en.svg" alt="Featured on AI Webcatalog" width="240" height="54" />
           </a>
           <a href="https://aihustle.tools" target="_blank" rel="noopener" className="text-sm text-muted-foreground">
             AI Hustle
