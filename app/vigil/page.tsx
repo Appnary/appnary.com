@@ -33,7 +33,7 @@ const checks = [
   },
   {
     title: "Change history",
-    body: "Vigil keeps the store events it can see, past the 250 Shopify shows in admin. It does not read staff accounts.",
+    body: "Vigil keeps the store events it can see, past the 250 Shopify shows in admin. It does not read your staff list or customer records.",
   },
   {
     title: "A switch you can flip",
@@ -134,6 +134,33 @@ export default async function VigilPage() {
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-6 pb-16">
+        <h2 className="text-2xl font-bold text-foreground">Pricing</h2>
+        <div className="mt-6 grid gap-4 sm:grid-cols-2">
+          <div className="rounded-xl border border-border-themed p-5">
+            <h3 className="text-base font-semibold text-foreground">Free</h3>
+            <p className="mt-1 text-2xl font-bold text-foreground">$0</p>
+            <ul className="mt-4 list-disc space-y-1 pl-5 text-sm text-muted-foreground">
+              <li>One scan a month</li>
+              <li>A test scan on a built-in sample theme</li>
+            </ul>
+          </div>
+          <div className="rounded-xl border border-border-themed p-5">
+            <h3 className="text-base font-semibold text-foreground">Vigil</h3>
+            <p className="mt-1 text-2xl font-bold text-foreground">$19<span className="text-sm font-normal text-muted-foreground"> / month</span></p>
+            <ul className="mt-4 list-disc space-y-1 pl-5 text-sm text-muted-foreground">
+              <li>Scan whenever you like</li>
+              <li>AI review of flagged code</li>
+              <li>Connect your AI agent</li>
+              <li>Turn off and Undo, and the Activity log</li>
+            </ul>
+          </div>
+        </div>
+        <p className="mt-4 text-sm text-muted-foreground">
+          The first subscription has a 14-day free trial. Shopify bills it, and you can cancel in the app at any time. Prices apply once Shopify approves the app.
+        </p>
       </section>
 
       <section className="mx-auto max-w-3xl px-6 pb-16">

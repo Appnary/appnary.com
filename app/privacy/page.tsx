@@ -10,7 +10,7 @@ export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
       <h1 className="text-3xl font-bold text-foreground">Privacy Policy</h1>
-      <p className="mt-4 text-sm text-muted-foreground-faint">Last updated: 26 October 2026</p>
+      <p className="mt-4 text-sm text-muted-foreground-faint">Last updated: 9 December 2026</p>
       <div className="mt-8 space-y-4 text-sm text-muted-foreground leading-relaxed">
         <p>This policy explains how Appnary handles data for its websites and Shopify apps. Appnary is a product of Binary Labs LLC, 1309 Coffeen Avenue, Sheridan, Wyoming 82801, USA (<a className="underline" href="https://binarylabssoft.com">binarylabssoft.com</a>). Binary Labs LLC is responsible for this data.</p>
         <h2 className="text-lg font-semibold text-foreground">Website</h2>
@@ -21,13 +21,14 @@ export default function PrivacyPage() {
         <p>If you join a waitlist, we store the email address and which product you asked about.</p>
         <h2 className="text-lg font-semibold text-foreground">Vigil</h2>
         <p>
-          Vigil requests theme read access only. It reads the published theme and the store events Shopify returns to the app. It does not request staff, customer, or order data.
+          Vigil requests theme read access only. It reads the published theme and the store events Shopify returns to the app. It does not request customer or order data, and it does not read your staff list. When you open the app, Shopify tells Vigil which staff member is signed in and whether they own the store or can edit themes. Vigil uses that only to decide who may turn a script off or change AI review settings, and keeps only the name or email of the person who connects an AI agent.
         </p>
         <p>For each store, Vigil stores:</p>
         <ul className="list-disc space-y-2 pl-5">
           <li>the Shopify access token, encrypted at rest;</li>
           <li>the storefront password, if you save one, encrypted at rest;</li>
           <li>the theme file and line behind each finding, and the original text of any line you turn off so it can be restored;</li>
+          <li>a fingerprint (hash) of each theme file, so a scan can tell what changed since the last one;</li>
           <li>storefront HTML from a live-page scan, kept in a cache for up to 60 minutes (the last good copy for up to 7 days);</li>
           <li>a log of scans and changes;</li>
           <li>agent tokens, stored only as hashes. The plain token is shown once;</li>
@@ -40,7 +41,7 @@ export default function PrivacyPage() {
           AI agents you connect, such as Claude (claude.ai, Claude Desktop, Claude Code, with any model including Opus), ChatGPT, Codex, Cursor, or any other MCP client, can read Vigil results for your store: theme findings, script hosts on the live page, change history, and any storefront HTML they upload. Vigil returns this data only when a connected client asks for it. What the client does with it, and how long it keeps it, is set by that provider. Connections are read-only unless you allow turn-off. You can revoke a connection or rotate a token at any time on the Agent page.
         </p>
         <p>
-          Vigil keeps its records while the app is installed. Uninstalling Vigil, or a Shopify shop redact request, deletes that store&apos;s Vigil records: tokens, connections, saved passwords, the change log, and turned-off lines. Cached storefront HTML expires within 7 days. Server logs keep the store domain and webhook events for troubleshooting. Other Appnary apps on the store are not affected.
+          Vigil keeps its records while the app is installed. Uninstalling Vigil, or a Shopify shop redact request, deletes that store&apos;s Vigil records: tokens, connections, saved passwords, the change log, theme file fingerprints, and turned-off lines. Cached storefront HTML expires within 7 days. Server logs keep the store domain and webhook events for troubleshooting. Other Appnary apps on the store are not affected.
         </p>
         <p>
           AI review: when a scan flags code, Vigil sends the store domain and a short snippet of each flagged line to an AI provider, which says whether it looks harmful. Appnary&apos;s default providers are Anthropic, with OpenAI as backup. If you save your own AI endpoint on the Agent page, Vigil uses that one instead. Snippets come from your theme and public storefront, not from customers.
