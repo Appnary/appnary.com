@@ -10,14 +10,6 @@ export function FooterBadges(): ReactNode {
           <a href="https://launchdog.dev/p/appnary?ref=badge">
             <img src="https://launchdog.dev/badges/appnary.svg" alt="Launching on Launchdog" width="200" height="54" />
           </a>
-          <a href="https://saasdirectorylist.com/launch/appnary" rel="nofollow" target="_blank">
-            <img src="https://saasdirectorylist.com/badge/appnary.svg?kind=listed&shape=standard&mode=light&size=m&v=2" alt="Listed on SaaS Directory List" width="250" height="54" loading="lazy" decoding="async" />
-          </a>
-          <script async src="https://saasdirectorylist.com/badge/appnary.js"></script>
-          <a href="https://saasdirectorypro.com/launch/appnary" rel="nofollow" target="_blank">
-            <img src="https://saasdirectorypro.com/badge/appnary.svg?kind=listed&shape=standard&mode=light&size=m&v=2" alt="Listed on SaaS Directory Pro" width="250" height="54" loading="lazy" decoding="async" />
-          </a>
-          <script async src="https://saasdirectorypro.com/badge/appnary.js"></script>
           <a href="https://softwareontheweb.com" rel="dofollow">
             <picture>
               <source srcSet="https://softwareontheweb.com/images/badge.svg?v=1792560811" type="image/svg+xml" />
@@ -208,9 +200,6 @@ export function FooterBadges(): ReactNode {
               alt="Featured on Buildlist"
               style={{ height: "40px", width: "auto" }}
             />
-          </a>
-          <a href="https://thesaasdir.com/product/appnary?ref=badge" rel="dofollow">
-            <img src="https://thesaasdir.com/badge/appnary.svg" alt="Featured on TheSaaSDir" width="182" height="46" />
           </a>
           <a
             className="footer-badge-card"
@@ -790,12 +779,6 @@ export function FooterBadges(): ReactNode {
               decoding="async"
             />
           </a>
-          <a href="https://saaslineup.com/product/appnary?ref=badge" rel="dofollow">
-            <img src="https://saaslineup.com/badge/appnary.svg" alt="Featured on SaaSLineup" width="182" height="46" />
-          </a>
-          <a href="https://thedevtoolsdir.com/product/appnary?ref=badge" rel="dofollow">
-            <img src="https://thedevtoolsdir.com/badge/appnary.svg" alt="Featured on TheDevToolsDir" width="182" height="46" />
-          </a>
           <a href="https://skylaun.ch/e-commerce/appnary" target="_blank" rel="noopener">
             <img
               src="https://skylaun.ch/badge/skylaunch-badge-light.svg"
@@ -888,9 +871,6 @@ export function FooterBadges(): ReactNode {
               loading="lazy"
               decoding="async"
             />
-          </a>
-          <a href="https://themicrosaasdir.com/product/appnary?ref=badge" rel="dofollow">
-            <img src="https://themicrosaasdir.com/badge/appnary.svg" alt="Featured on TheMicroSaaSDir" width="182" height="46" />
           </a>
           <a href="https://www.outdr.lol/card/appnary.com" target="_blank" rel="noopener">
             <img
