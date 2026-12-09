@@ -27,7 +27,7 @@ const articleJsonLd = {
   description:
     "Connect the Vigil MCP server to Claude, ChatGPT, Codex, Cursor, or any MCP client. Sign in with your Shopify store. Read-only by default.",
   datePublished: "2026-10-17",
-  dateModified: "2026-10-19",
+  dateModified: "2026-12-09",
   author: { "@type": "Organization", name: "Appnary" },
   publisher: { "@type": "Organization", name: "Appnary" },
   mainEntityOfPage: "https://appnary.com/docs/vigil-mcp",
@@ -49,6 +49,10 @@ export default function VigilMcpDocsPage() {
         Vigil has a Model Context Protocol (MCP) server. An AI client can scan your Shopify store, read the
         live storefront, and, if you allow it, turn a risky script off. You sign in with your store. You do
         not copy a token.
+      </p>
+      <p className="mt-4 text-foreground/80">
+        Agent access is part of the paid Vigil plan ($19 a month after a 14-day trial, billed by Shopify).
+        On the free plan the tools return a message that says so. Signing in works on either plan.
       </p>
       <p className="mt-4 text-foreground/80">
         MCP server URL: <code className="rounded bg-foreground/5 px-1.5 py-0.5 text-sm">{MCP_URL}</code>
@@ -145,6 +149,15 @@ export default function VigilMcpDocsPage() {
         without that permission, it gets a message that says where to enable it.
       </p>
 
+      <h2 className="mt-14 text-2xl font-bold text-foreground">Incomplete scans</h2>
+      <p className="mt-4 text-foreground/80">
+        <code className="text-sm">scan_store</code> returns <code className="text-sm">complete: true</code> when
+        it read the theme and the live page. If it could not read one of them, it returns
+        <code className="text-sm"> complete: false</code> with a warning and, when the theme was unreadable, flags
+        the result as an error. An empty findings list then means nothing was checked, not that the store is safe.
+        Reopen Vigil in Shopify admin to renew access, then scan again.
+      </p>
+
       <h2 className="mt-14 text-2xl font-bold text-foreground">Rate limits</h2>
       <p className="mt-4 text-foreground/80">
         Limits apply per connection, per minute, as listed above. Past the limit, the server returns
@@ -160,7 +173,7 @@ export default function VigilMcpDocsPage() {
 
       <h2 className="mt-14 text-2xl font-bold text-foreground">Security notes</h2>
       <ul className="mt-4 list-disc space-y-3 pl-6 text-foreground/80">
-        <li>There is no token to copy or leak. Each connection is created by a Shopify sign-in and can be revoked.</li>
+        <li>Connections made by signing in involve no token to copy or leak, and each can be revoked. Only a client that cannot sign in needs a Vigil API token, which you create under Advanced on the Agent page. It is not an AI provider key and never goes into the AI review form.</li>
         <li>Each connection works for one store only.</li>
         <li>Vigil asks Shopify for theme read access only. It reads no customer or order records. It keeps only the name or email of the staff member who connects a client.</li>
       </ul>
