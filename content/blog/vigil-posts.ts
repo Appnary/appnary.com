@@ -310,7 +310,7 @@ ${vigilNote} It flags secret-looking strings in theme code and embeds and names 
 
 ## What the agent can ask for
 
-Vigil's MCP tools are scan_store, warm_live_page, block_host, unblock_host, and list_blocked_hosts. A per-store agent token controls which store a connection can reach. In testing, you create the token for a store yourself.
+Vigil's MCP tools are scan_store, warm_live_page, block_host, unblock_host, and list_blocked_hosts. Each connection is made by a Shopify sign-in and works for one store only. You can revoke it at any time.
 
 - scan_store returns findings for the published theme, app embeds, app blocks, and external frames.
 - warm_live_page loads the rendered storefront so scripts added at runtime can be seen.

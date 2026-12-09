@@ -49,7 +49,7 @@ const features = [
   { name: "Turn off and Undo", detail: "Blocks scripts that load after the Vigil blocker embed: body scripts, tag managers, and app injections. Scripts hard-coded in the theme head are flagged with the line to remove. Undo lifts a block. No app is uninstalled.", status: "In testing" },
   { name: "Agency kill switch", detail: "Turns one host off across the stores on one account.", status: "In testing" },
   { name: "Theme change alerts", detail: "Records when the published theme changes, so you know to scan again.", status: "In testing" },
-  { name: "MCP tools", detail: "scan_store, warm_live_page, block_host, unblock_host, and list_blocked_hosts, with a per-store agent token.", status: "In testing" },
+  { name: "MCP tools", detail: "scan_store, warm_live_page, block_host, unblock_host, and list_blocked_hosts, connected to your AI agent by sign-in.", status: "In testing" },
   { name: "Public MCP access", detail: "Sign in with Shopify from Claude, ChatGPT, Codex, Cursor, or any AI agent. Read-only unless you allow turn-off.", status: "In testing" },
   { name: "Install from the App Store", detail: "Available after Shopify approves the listing.", status: "Planned" },
 ];
