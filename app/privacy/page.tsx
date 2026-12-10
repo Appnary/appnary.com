@@ -10,7 +10,7 @@ export default function PrivacyPage() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
       <h1 className="text-3xl font-bold text-foreground">Privacy Policy</h1>
-      <p className="mt-4 text-sm text-muted-foreground-faint">Last updated: 9 December 2026</p>
+      <p className="mt-4 text-sm text-muted-foreground-faint">Last updated: 10 December 2026</p>
       <div className="mt-8 space-y-4 text-sm text-muted-foreground leading-relaxed">
         <p>This policy explains how Appnary handles data for its websites and Shopify apps. Appnary is a product of Binary Labs LLC, 1309 Coffeen Avenue, Sheridan, Wyoming 82801, USA (<a className="underline" href="https://binarylabssoft.com">binarylabssoft.com</a>). Binary Labs LLC is responsible for this data.</p>
         <h2 className="text-lg font-semibold text-foreground">Website</h2>
@@ -31,6 +31,7 @@ export default function PrivacyPage() {
           <li>a fingerprint (hash) of each theme file, so a scan can tell what changed since the last one;</li>
           <li>storefront HTML from a live-page scan, kept in a cache for up to 60 minutes (the last good copy for up to 7 days);</li>
           <li>a log of scans and changes;</li>
+          <li>the alert email address, if you enter one on the Agent page, and whether you chose the weekly summary;</li>
           <li>Vigil API tokens, stored only as hashes. The plain token is shown once;</li>
           <li>for each AI connection, the name of the client, the name or email of the Shopify staff member who connected it, and hashed access and refresh tokens. Access tokens last 1 hour and refresh tokens 30 days. The Shopify token from that sign-in is not kept.</li>
         </ul>
@@ -41,13 +42,16 @@ export default function PrivacyPage() {
           AI agents you connect, such as Claude (claude.ai, Claude Desktop, Claude Code, with any model including Opus), ChatGPT, Codex, Cursor, or any other MCP client, can read Vigil results for your store: theme findings, script hosts on the live page, change history, and any storefront HTML they upload. Vigil returns this data only when a connected client asks for it. What the client does with it, and how long it keeps it, is set by that provider. Connections are read-only unless you allow turn-off. You can revoke a connection or rotate a token at any time on the Agent page.
         </p>
         <p>
-          Vigil keeps its records while the app is installed. Uninstalling Vigil, or a Shopify shop redact request, deletes that store&apos;s Vigil records: tokens, connections, saved passwords, the change log, theme file fingerprints, and turned-off lines. Cached storefront HTML expires within 7 days. Server logs keep the store domain and webhook events for troubleshooting. Other Appnary apps on the store are not affected.
+          Vigil keeps its records while the app is installed. Uninstalling Vigil, or a Shopify shop redact request, deletes that store&apos;s Vigil records: tokens, connections, saved passwords, the alert email address, the change log, theme file fingerprints, and turned-off lines. Cached storefront HTML expires within 7 days. Server logs keep the store domain and webhook events for troubleshooting. Other Appnary apps on the store are not affected.
         </p>
         <p>
           AI review: when a scan flags code, Vigil sends the store domain and a short snippet of each flagged line to an AI provider, which says whether it looks harmful. Appnary&apos;s default providers are Anthropic, with OpenAI as backup. If you save your own AI endpoint on the Agent page, Vigil uses that one instead. Snippets come from your theme and public storefront, not from customers.
         </p>
         <p>
-          Host checks: Vigil looks up the registration date of script hosts found on your storefront in public domain registries (RDAP). Only the host name is sent.
+          Host checks: Vigil looks up the registration date of script hosts found on your storefront in public domain registries (RDAP), checks that the host&apos;s domain still has a DNS address, and may check the host name against abuse.ch URLhaus, a public list of malware hosts. Only the host name is sent.
+        </p>
+        <p>
+          Emails: if you enter an alert email address on the Agent page, Vigil emails it when a scan finds a script, app embed or key that was not there before, and, if you tick the option, a weekly summary of what is on your store and what changed. The emails name the theme file and line or the app, never a key or code. Emails are delivered by Resend. Clear the address on the Agent page, or uninstall Vigil, to stop them.
         </p>
         <p>
           Shopify&apos;s customer data request and customer redact webhooks are accepted. Vigil holds no customer records, so there is nothing to export or erase for a customer.
