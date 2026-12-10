@@ -132,7 +132,7 @@ Search the theme code for each unknown domain. If there is a hit, the file and l
 
 For each script, you want an answer to three questions. Which app or person put it there? Do you still use that app? What does it have access to on the page? A script on a product page can read what is on that page. A script that also loads on pages with forms can read what customers type.
 
-Anything you cannot answer for is a candidate to remove. Turn embeds off in the theme editor. For theme code, duplicate the theme and delete on the copy first, as in our guide to [removing leftover app code](/blog/remove-leftover-app-code-shopify-theme).
+Anything you cannot answer for is a candidate to remove. Turn embeds off in the theme editor. For theme code, duplicate the theme and delete on the copy first, as in our guide to [removing leftover app code](/blog/remove-leftover-app-code-shopify-theme). Old integrations also leave keys behind, so [check your theme for leaked API keys](/blog/shopify-theme-leaked-api-keys) at the same time.
 
 ${vigilNote} Its scan ties each external script to a file or an app name, and reads the rendered page too, so scripts added at runtime show up.`,
     faqs: [
@@ -196,7 +196,7 @@ Read the recent activity for changes you did not expect: a new staff account, a 
 
 ## Make it a habit
 
-Put the review on the calendar once a quarter, and run it again when an agency or freelancer finishes. For a theme-side check to go with it, see how to [find which app added a script](/blog/find-which-shopify-app-added-a-script).
+Put the review on the calendar once a quarter, and run it again when an agency or freelancer finishes. For a theme-side check to go with it, see how to [find which app added a script](/blog/find-which-shopify-app-added-a-script), and how to [check the theme for leaked API keys](/blog/shopify-theme-leaked-api-keys) that a former developer or agency may have left in it.
 
 ${vigilNote} It does not replace this review, because it does not read staff accounts.`,
     faqs: [
@@ -221,10 +221,10 @@ ${vigilNote} It does not replace this review, because it does not read staff acc
     excerpt:
       "Theme code is public to every visitor. A key pasted into it is public too. How to look for secrets in your theme, which ones matter, and how to rotate them.",
     metaDescription:
-      "Anyone can read your Shopify theme code. Check for leaked API keys and tokens, learn which ones are safe, and rotate any that are not.",
+      "Found an API key in your Shopify theme? Anyone can read it. See which keys are safe, how to scan the rest of the theme, and how to rotate exposed ones.",
     category: "Security",
     publishedAt: "2026-10-14",
-    updatedAt: "2026-12-08",
+    updatedAt: "2026-12-10",
     author: "The Appnary Team",
     readingMinutes: 6,
     tags: ["Shopify security", "API keys", "Theme code"],
@@ -325,7 +325,7 @@ An agent can read the findings and draft a plan. The decision to turn a script o
 
 ## Where this stands
 
-You connect from Claude, ChatGPT, Codex, Cursor, or any MCP client by signing in with Shopify, and it is part of the paid Vigil plan. The Shopify App Store listing is not available yet. If you want a manual version of the same check today, start with [how to find which app added a script](/blog/find-which-shopify-app-added-a-script).
+You connect from Claude, ChatGPT, Codex, Cursor, or any MCP client by signing in with Shopify, and it is part of the paid Vigil plan. The Shopify App Store listing is not available yet. If you want a manual version of the same check today, start with [how to find which app added a script](/blog/find-which-shopify-app-added-a-script) and [how to check a theme for leaked API keys](/blog/shopify-theme-leaked-api-keys).
 
 [Read the Vigil notes](/docs) or [join the waitlist](/vigil#waitlist). There is no install link until Shopify approves the app.`,
     faqs: [
@@ -390,7 +390,7 @@ Apps add code in other ways. Shopify describes app embeds as app-provided elemen
 
 The list in Tag Manager shows what is configured. The browser shows what runs. Open your storefront in a private window, open the developer tools, go to the Network tab, reload and filter by JS. Group what you see by domain. Check a product page, the cart, and the homepage, since different pages load different scripts. Any domain you cannot tie to a tag, a pixel, an embed or a theme file is the one to chase.
 
-Tracing a script to its app or theme file is covered step by step in [how to find which app added a script](/blog/find-which-shopify-app-added-a-script), and removing what is left behind is in [removing leftover app code](/blog/remove-leftover-app-code-shopify-theme). For an agency audit of every script on a client store, see [how to build a storefront script inventory](/blog/shopify-storefront-script-inventory).
+Tracing a script to its app or theme file is covered step by step in [how to find which app added a script](/blog/find-which-shopify-app-added-a-script), and removing what is left behind is in [removing leftover app code](/blog/remove-leftover-app-code-shopify-theme). For an agency audit of every script on a client store, see [how to build a storefront script inventory](/blog/shopify-storefront-script-inventory). Keys pasted into theme code are a separate check: [leaked API keys in a Shopify theme](/blog/shopify-theme-leaked-api-keys).
 
 ## What to do with what you find
 
@@ -453,7 +453,7 @@ For a one-off prelaunch check, the Network tab plus Tag Assistant covers it. For
 4. Match the two lists. Every domain that loads should tie to a theme file, an app embed, a pixel or a tag. Anything left over is the item to chase.
 5. Note an owner for each script: the app, the vendor or the person who added the tag.
 
-Tracing a single unknown script is covered in [how to find which app added a script](/blog/find-which-shopify-app-added-a-script), and Tag Manager specifics are in [how to find a script loaded through Google Tag Manager](/blog/find-script-loaded-by-google-tag-manager-shopify).
+Tracing a single unknown script is covered in [how to find which app added a script](/blog/find-which-shopify-app-added-a-script), and Tag Manager specifics are in [how to find a script loaded through Google Tag Manager](/blog/find-script-loaded-by-google-tag-manager-shopify). If a tag or custom script contains a key, see [leaked API keys in a Shopify theme](/blog/shopify-theme-leaked-api-keys).
 
 ## What to check for each script
 

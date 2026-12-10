@@ -254,10 +254,11 @@ None of this requires new software to start, though. The spreadsheet, the weekly
   {
     slug: "shopify-analytics-vs-google-analytics",
     title: "Google Analytics for Shopify: Shopify Analytics vs GA4",
+    metaDescription: `Shopify Analytics or GA4? See what each reports, which GA4 metrics matter for a Shopify store, and when you need both.`,
     excerpt: `Shopify Analytics already covers sales, sessions, and conversion rate. See what Google Analytics 4 adds, when you need both, and when native reports are enough.`,
     category: "Analytics",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-09-30",
+    updatedAt: "2026-12-10",
     author: "The Appnary Team",
     readingMinutes: 6,
     tags: ["Shopify Analytics", "Google Analytics", "GA4", "Ecommerce", "Conversion Tracking"],
@@ -271,6 +272,10 @@ For a lot of stores, especially single-product shops or anyone running a lean ca
 Where Shopify's native reports run out of road is anything that requires tracking behavior across visits or building visitors into a defined audience. GA4 lets you set up custom events for things Shopify doesn't track by default: scroll depth, video plays, clicks on a button that isn't tied to a purchase. It can connect activity across devices when you have suitable identity data. That isn't automatic for every visitor: [Google's reporting identity guide](https://support.google.com/analytics/answer/10976610) explains how User-ID, device IDs, and modeling affect the result. Two anonymous visits on different devices aren't guaranteed to become one journey. It also lets you build audiences for remarketing, such as everyone who viewed a product but didn't buy in the last 30 days, and push those audiences into Google Ads. That matters for stores spending real money on paid search or Performance Max campaigns, because GA4's conversion data can feed Google's bidding algorithms more context than a single purchase event, which in theory helps Google spend the budget toward people more likely to buy.
 
 That bidding integration is a different thing from simply having Google's conversion tag installed, and the two get confused constantly. A Google Ads conversion tag just tells Google a purchase happened, which is enough for basic conversion tracking. GA4 is the fuller reporting layer sitting next to it. If you're trying to sort out which of these you actually need for your ad accounts, [this comparison of pixel tracking versus tag tracking](/blog/facebook-pixel-vs-google-tag) walks through the distinction in more detail.
+
+## Which GA4 metrics matter for a Shopify store
+
+Once GA4 is connected, a handful of ecommerce metrics answer most questions: sessions and engaged sessions for traffic, items viewed and add-to-carts for interest, checkouts for intent, and purchases with purchase revenue for results. GA4 collects these from the ecommerce events, so they depend on the integration working. They are measured from the browser and can differ from Shopify's order totals, so compare the same dates and definitions before treating a gap as an error. For the ad-side view, see [how to measure true ROAS after returns](/blog/calculate-true-roas).
 
 To connect GA4, create a property and web data stream, then connect the property through Shopify's Google & YouTube app. [Shopify's GA4 setup guide](https://help.shopify.com/en/manual/reports-and-analytics/google-analytics/google-analytics-setup) confirms that ecommerce events are collected automatically after setup. You don't need Google Tag Manager just to start collecting those standard events. Additional custom behavior tracking is a separate job.
 
