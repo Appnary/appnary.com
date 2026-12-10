@@ -55,6 +55,8 @@ Search the code editor for the app's name, then for the domain its scripts loade
 
 Delete the render call or script tag first, then the snippet file it pointed to, and reload the preview after each step. If something breaks, undo the last edit. Do not delete a line you cannot tie to the app.
 
+While you are in the code, also look for keys the old integration left behind. See [leaked API keys in a Shopify theme](/blog/shopify-theme-leaked-api-keys) for what to search for and which keys to rotate.
+
 ## Why it is worth the afternoon
 
 Leftover code is dead weight at best. At worst it is a script from a company you no longer have a relationship with, running on every page, including ones that handle customer details. If the vendor's domain changes hands or is compromised, your storefront loads whatever is served there.
