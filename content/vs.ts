@@ -215,6 +215,33 @@ export const VS_PAGES: VsPage[] = [
     pickVigil:
       "You want every external script on the storefront mapped to its file or app, leaked keys flagged, or a script switched off with an undo, or you want to run the scan from an AI agent. Vigil is in development, so use GhostCode until it is live.",
   },
+  {
+    slug: "themesweep",
+    name: "ThemeSweep",
+    listing: "https://www.themesweep.com/",
+    sourceLabel: "ThemeSweep's site",
+    checked: "10 Dec 2026",
+    title: "Vigil vs ThemeSweep for Shopify leftover app code | Appnary",
+    description:
+      "ThemeSweep finds code left in your theme by uninstalled apps and cleans it on a duplicate theme with a 30-day rollback. Vigil maps every external script and flags leaked keys. A fact-checked comparison.",
+    intro:
+      "ThemeSweep is built for one job: code that uninstalled apps left in your theme files. Vigil is broader on what is running now: every external script, the theme file or app behind it, and leaked keys. ThemeSweep is on the App Store today. Vigil is not yet.",
+    otherSummary:
+      "Per its own site, ThemeSweep (published by JMS Dev Lab) scans supported Liquid, CSS, JavaScript and JSON theme files for code left behind by uninstalled apps, using known app-code signatures that show the likely source app and a confidence level. It checks for orphan files, unused snippets and sections, and leftover render tags. Cleanup of the findings you approve runs on a duplicate theme with a preview, with a quarantine mode that comments code out instead of deleting it, and a backup you can roll back for 30 days. Plans: Free (unlimited diagnostic scans for one store and one cleanup of a single reviewed finding), Starter $9.99/month, Pro $19.99/month, Agency $39.99/month.",
+    rows: [
+      row(0, "Live on the Shopify App Store"),
+      row(1, "Scans theme files for known leftover app-code patterns and names the likely source app. The site does not describe a full inventory of external scripts on the live storefront"),
+      row(2, "Not listed"),
+      row(3, "Cleans selected findings on a duplicate theme with preview, quarantine mode and 30-day rollback. Does not switch scripts off on the live storefront"),
+      row(4, "Not listed"),
+      row(5, "Not listed"),
+      row(6, "Free, Starter $9.99/month, Pro $19.99/month, Agency $39.99/month"),
+    ],
+    pickOther:
+      "Your main job is cleaning up code that uninstalled apps left in the theme, with a duplicate theme, preview and rollback, and you want to install it today.",
+    pickVigil:
+      "You want every external script on the storefront mapped to its file or app, leaked keys flagged, or a script switched off with an undo, or you want to run the scan from an AI agent. Vigil is in development, so use ThemeSweep until it is live.",
+  },
 ];
 
 // Adding a slug? Also add it to the /vs/ redirect allowlist in next.config.ts, or the page 308s to /vigil.
