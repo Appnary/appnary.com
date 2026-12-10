@@ -242,6 +242,33 @@ export const VS_PAGES: VsPage[] = [
     pickVigil:
       "You want every external script on the storefront mapped to its file or app, leaked keys flagged, or a script switched off with an undo, or you want to run the scan from an AI agent. Vigil is in development, so use ThemeSweep until it is live.",
   },
+  {
+    slug: "observepoint",
+    name: "ObservePoint",
+    listing: "https://help.observepoint.com/en/",
+    sourceLabel: "ObservePoint's help center",
+    checked: "10 Dec 2026",
+    title: "Vigil vs ObservePoint for Shopify script and tag audits | Appnary",
+    description:
+      "ObservePoint audits the tags and scripts on a website across many pages. Vigil maps every external script on a Shopify storefront to its theme file or app and flags leaked keys. A fact-checked comparison.",
+    intro:
+      "ObservePoint is a general web governance platform: it scans sites for tags, tracks tag health and checks rules. Vigil is built only for Shopify stores: every external script, the theme file or app behind it, and leaked keys. ObservePoint is available today. Vigil is not yet.",
+    otherSummary:
+      "Per its help center, ObservePoint is a platform to monitor and govern the tags and data on a website. Audits are its web scanning engine, with URL sources, schedules and rules, and reports on tag inventory (including rogue tags), tag health and page load. Journeys simulate users on paths such as forms and checkouts. Tag and Variable Rules and Alerts notify you by email when results do not meet expectations, and there is a REST API, a free ObservePoint Debugger Chrome extension, and an MCP server for asking an AI assistant about your Audits and account data. Onboarding comes in Standard and Premium packages. We could not check pricing: its main site blocks automated requests, and the help center does not list prices.",
+    rows: [
+      row(0, "Available. The help center documents Standard and Premium onboarding packages"),
+      row(1, "Audits report the tags found across the pages scanned, including rogue tags. The help center sections we read do not describe naming the Shopify theme file or app behind each script"),
+      row(2, "Not listed"),
+      row(3, "Alerts and Rules notify you when results fail. Does not switch scripts off on the live storefront"),
+      row(4, "Yes. It has an MCP server for asking about your Audits and account data"),
+      row(5, "Not listed"),
+      row(6, "Not listed in the help center"),
+    ],
+    pickOther:
+      "You audit tags and variables across many pages or sites on an ongoing schedule, with rules, alerts, journeys for checkouts and an API, and you are not limited to Shopify.",
+    pickVigil:
+      "You run a Shopify store and want every external script mapped to its theme file or app, leaked keys flagged, or a script switched off with an undo, from an AI agent. Vigil is in development, so use ObservePoint until it is live.",
+  },
 ];
 
 // Adding a slug? Also add it to the /vs/ redirect allowlist in next.config.ts, or the page 308s to /vigil.
