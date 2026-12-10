@@ -16,11 +16,11 @@ export const vigilPosts: BlogPost[] = [
       "Uninstalled a Shopify app but the code is still in your theme? Find leftover snippets, scripts, and app embeds, and remove them safely.",
     category: "Security",
     publishedAt: "2026-10-14",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-10",
     author: "The Appnary Team",
     readingMinutes: 7,
     tags: ["Shopify security", "Theme code", "Apps"],
-    tldr: `If an app's script still loads after you uninstall it, the code is still in your theme or an app embed is still on. Audit first, delete second: run a read-only scanner such as Residue, ThemeSweep or GhostCode: Theme Audit, confirm in the browser Network tab, then work on a duplicate theme. Apps built with theme app extensions clean up after themselves. Older apps that edited theme files often do not. Duplicate the theme, search for the old app's name and domain, check app embeds, then delete only what you can tie to the app.`,
+    tldr: `If an app's script still loads after you uninstall it, the code is still in your theme or an app embed is still on. Audit first, delete second: run a read-only scanner such as ThemeSweep or GhostCode: Theme Audit, confirm in the browser Network tab, then work on a duplicate theme. Apps built with theme app extensions clean up after themselves. Older apps that edited theme files often do not. Duplicate the theme, search for the old app's name and domain, check app embeds, then delete only what you can tie to the app.`,
     body: `When you uninstall a Shopify app, the app stops running on Shopify's side. Whether its code leaves your theme depends on how the app was built.
 
 Apps that use theme app extensions add blocks and embeds that Shopify disables when the app is removed. Apps that were installed by editing theme files, often older ones, can leave snippets, sections, and script tags behind. Those leftovers keep loading on the storefront, and a script from a vendor you no longer use is still a script you are trusting.
@@ -29,7 +29,6 @@ Apps that use theme app extensions add blocks and embeds that Shopify disables w
 
 If an uninstalled app's script still loads, something in the theme or an app embed is still calling it. If you want a tool to do the finding, pick one that scans without changing anything, shows the evidence for each finding, and works on a copy of your theme. Options to look at:
 
-- Residue: Leftover Code Clean. Its Shopify App Store listing describes finding and removing leftover code from uninstalled apps ([Residue on the Shopify App Store](https://apps.shopify.com/theme-residue-cleaner)). Check the listing for what it changes and what it costs before you install it.
 - ThemeSweep. Its site says scans are read-only, that it shows the file, the likely source app and a confidence level, and that cleanup runs on a duplicate theme with a backup you can roll back for 30 days. It lists a free plan with unlimited diagnostic scans ([ThemeSweep](https://www.themesweep.com/)).
 - GhostCode: Theme Audit. Its Shopify App Store listing says it reads your live storefront and theme and reports leftover code from uninstalled apps, and lists a free plan ([GhostCode on the Shopify App Store](https://apps.shopify.com/ghost-code)).
 - Browser developer tools. Free. The Network tab shows every script that actually loads, so you can confirm the old app's domain is still there and, after cleanup, that it is gone.
@@ -64,11 +63,11 @@ ${vigilNote} It is built to name the theme file or app behind each external scri
     faqs: [
       {
         q: `I uninstalled an app but its script is still loading. Which scanner traces it?`,
-        a: `A read-only theme scanner such as Residue, ThemeSweep or GhostCode: Theme Audit looks for code left behind by uninstalled apps, and the browser Network tab confirms whether the old app's domain still loads. We have not tested those apps. Also check the App embeds tab in the theme editor, since an old embed can still be on. Vigil, our scanner, is built to name the file or app behind each script, but it is in development and cannot be installed yet.`,
+        a: `A read-only theme scanner such as ThemeSweep or GhostCode: Theme Audit looks for code left behind by uninstalled apps, and the browser Network tab confirms whether the old app's domain still loads. We have not tested those apps. Also check the App embeds tab in the theme editor, since an old embed can still be on. Vigil, our scanner, is built to name the file or app behind each script, but it is in development and cannot be installed yet.`,
       },
       {
         q: `What should I use to check my theme for leftover scripts before I delete anything?`,
-        a: `Use a read-only scan that shows the evidence for each finding and works on a copy of your theme, then check each finding yourself. Residue, ThemeSweep and GhostCode: Theme Audit are options to look at, and none has been tested by us. ThemeSweep says its scans are read-only. The manual steps in this guide need no tool.`,
+        a: `Use a read-only scan that shows the evidence for each finding and works on a copy of your theme, then check each finding yourself. ThemeSweep and GhostCode: Theme Audit are options to look at, and we have not tested either. ThemeSweep says its scans are read-only. The manual steps in this guide need no tool.`,
       },
       {
         q: `Does uninstalling a Shopify app remove its code from my theme?`,
