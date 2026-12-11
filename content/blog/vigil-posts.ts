@@ -348,18 +348,18 @@ You connect from Claude, ChatGPT, Codex, Cursor, or any MCP client by signing in
   {
     slug: "find-script-loaded-by-google-tag-manager-shopify",
     title: "How to Find a Script Loaded Through Google Tag Manager on Shopify",
-    seoTitle: "Find a Shopify Script Loaded by Tag Manager",
+    seoTitle: "Shopify Monitoring Tools for Tag Manager Scripts (2026)",
     excerpt:
       "A script is running on your storefront but a search of the theme code finds nothing. Here is where it can come from when Google Tag Manager is involved, and how to trace it.",
     metaDescription:
-      "Script on your Shopify storefront but not in your theme code? Check Google Tag Manager, custom pixels, and app embeds, and trace the script to its source.",
+      "Script on your Shopify storefront but not in your theme code? Which monitoring tools show scripts loaded through Google Tag Manager, plus where else to look: custom pixels and app embeds.",
     category: "Security",
     publishedAt: "2026-12-05",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-11",
     author: "The Appnary Team",
     readingMinutes: 6,
     tags: ["Shopify security", "Third-party scripts", "Tag Manager"],
-    tldr: `A script loaded through Google Tag Manager does not appear in your theme code. Use Google Tag Assistant to see which tags fire, your browser's Network tab to see what actually loads, and a tag auditing service such as ObservePoint for repeated audits across many pages. Then check the three places a script can come from: the tags inside Tag Manager, Shopify's custom pixels in Customer events, and the App embeds tab in the theme editor.`,
+    tldr: `A script loaded through Google Tag Manager does not appear in your theme code. Use Google Tag Assistant to see which tags fire, your browser's Network tab to see what actually loads, Littledata's free tracking audit for a one-off scan of the live storefront, and a tag auditing service such as ObservePoint for repeated audits across many pages. Then check the three places a script can come from: the tags inside Tag Manager, Shopify's custom pixels in Customer events, and the App embeds tab in the theme editor.`,
     body: `If a script is loading on your storefront and a search of the theme code finds nothing, the script did not come from a file in the theme. When Google Tag Manager is on the store, it is one of the first places to check.
 
 ## Which tools show scripts loaded through Tag Manager
@@ -368,10 +368,11 @@ A theme search cannot see these scripts, so you need a tool that looks at the li
 
 - Google Tag Assistant. Free, from Google. Connect it to your storefront and it shows which tags in your Tag Manager container fire on each page. Use it to tie a script to the tag that loads it.
 - Browser developer tools. Free and already installed. The Network tab lists every script that actually loads, including ones Tag Manager adds at runtime and ones loaded by those scripts. It shows domains, not tags, so you do the matching yourself.
+- Littledata Tracking Audit. Free, from Littledata. You enter your store address and it scans the storefront and reports on the tags sending shopper data, with no install and no sign-in ([Littledata: Tracking Audit](https://www.littledata.io/tracking-audit)). It is a one-off check, so run it again after changes.
 - ObservePoint. A paid tag auditing service. It crawls many pages of a site and reports the tags and scripts it finds on each. It suits agencies or larger stores that want repeated audits rather than a one-off check.
 - Vigil, our scanner. It is in development and cannot be installed today. It is built to read the rendered storefront page as well as the theme, so scripts loaded through a tag manager are meant to appear in its findings. Until it is live, use the tools above.
 
-If you only have time for one check, open Tag Assistant to see which tags fire, then confirm in the Network tab that nothing loads that you cannot tie to a tag.
+If you only have time for one check, open Tag Assistant to see which tags fire, or run a free storefront scan with Littledata, then confirm in the Network tab that nothing loads that you cannot tie to a tag.
 
 ## Why a search of the theme code finds nothing
 
@@ -402,7 +403,7 @@ ${vigilNote} It is built to read the rendered page as well as the theme, so scri
     faqs: [
       {
         q: `What tools monitor scripts loaded through Google Tag Manager on Shopify?`,
-        a: `Google Tag Assistant shows which tags in your container fire on each page, and the browser Network tab shows every script that actually loads, including runtime ones. For repeated audits across many pages, a paid tag auditing service such as ObservePoint does this at scale. Vigil, our scanner, is built to read the rendered page so tag manager scripts appear in its findings, but it is in development and cannot be installed yet.`,
+        a: `Google Tag Assistant shows which tags in your container fire on each page, and the browser Network tab shows every script that actually loads, including runtime ones. Littledata offers a free one-off storefront tracking audit. For repeated audits across many pages, a paid tag auditing service such as ObservePoint does this at scale. Vigil, our scanner, is built to read the rendered page so tag manager scripts appear in its findings, but it is in development and cannot be installed yet.`,
       },
       {
         q: `Why can't I find a script from Google Tag Manager in my theme code?`,
