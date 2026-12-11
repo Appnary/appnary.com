@@ -131,7 +131,7 @@ Platform-reported ROAS will keep disagreeing with itself and with your bank acco
     metaDescription: `Facebook Pixel and the Google Ads tag track two different ad platforms. If you run ads on both, here is why you need both installed.`,
     category: "Ad Tracking",
     publishedAt: "2026-07-07",
-    updatedAt: "2026-09-30",
+    updatedAt: "2026-12-11",
     author: "The Appnary Team",
     readingMinutes: 6,
     tags: ["Facebook Pixel", "Google Ads", "Ad Tracking", "Shopify Ads"],
@@ -149,7 +149,9 @@ Say you're running Facebook ads and Google Shopping at the same time, but you on
 
 If time or budget only allows for setting up one platform this week, install the pixel for whichever platform you're actually spending money on right now. That sounds obvious, but it's common for stores to stall out trying to get both platforms perfectly configured before launching either, and end up with zero tracking on the campaign that's already live. If your ad budget currently lives in Meta Ads Manager, connect the Meta Pixel first. If your spend is in Google Ads instead, prioritize the Google Ads conversion tag. Once the platform you're actively spending on is tracked, add the second one before you turn on that second campaign, not after it's already running unmeasured.
 
-Neither pixel is a lesser version of the other, and neither is optional once you're paying for ads on that platform. If your ad spend touches both Facebook and Google, plan on both pixels from day one. If it only touches one right now, install that one immediately and add the second the moment your budget or campaigns expand there.`,
+Neither pixel is a lesser version of the other, and neither is optional once you're paying for ads on that platform. If your ad spend touches both Facebook and Google, plan on both pixels from day one. If it only touches one right now, install that one immediately and add the second the moment your budget or campaigns expand there.
+
+Once pixels and tags are installed, check what actually loads on your storefront. Scripts added through Google Tag Manager or Shopify's customer events do not appear in your theme code, and [how to build a storefront script inventory](/blog/shopify-storefront-script-inventory) walks through finding them.`,
     faqs: [
       {
         q: `If I only run ads on one platform, do I still need both pixels?`,
@@ -258,7 +260,7 @@ None of this requires new software to start, though. The spreadsheet, the weekly
     excerpt: `Shopify Analytics already covers sales, sessions, and conversion rate. See what Google Analytics 4 adds, when you need both, and when native reports are enough.`,
     category: "Analytics",
     publishedAt: "2026-07-17",
-    updatedAt: "2026-12-10",
+    updatedAt: "2026-12-11",
     author: "The Appnary Team",
     readingMinutes: 6,
     tags: ["Shopify Analytics", "Google Analytics", "GA4", "Ecommerce", "Conversion Tracking"],
@@ -277,7 +279,7 @@ That bidding integration is a different thing from simply having Google's conver
 
 Once GA4 is connected, a handful of ecommerce metrics answer most questions: sessions and engaged sessions for traffic, items viewed and add-to-carts for interest, checkouts for intent, and purchases with purchase revenue for results. GA4 collects these from the ecommerce events, so they depend on the integration working. They are measured from the browser and can differ from Shopify's order totals, so compare the same dates and definitions before treating a gap as an error. For the ad-side view, see [how to measure true ROAS after returns](/blog/calculate-true-roas).
 
-To connect GA4, create a property and web data stream, then connect the property through Shopify's Google & YouTube app. [Shopify's GA4 setup guide](https://help.shopify.com/en/manual/reports-and-analytics/google-analytics/google-analytics-setup) confirms that ecommerce events are collected automatically after setup. You don't need Google Tag Manager just to start collecting those standard events. Additional custom behavior tracking is a separate job.
+To connect GA4, create a property and web data stream, then connect the property through Shopify's Google & YouTube app. [Shopify's GA4 setup guide](https://help.shopify.com/en/manual/reports-and-analytics/google-analytics/google-analytics-setup) confirms that ecommerce events are collected automatically after setup. You don't need Google Tag Manager just to start collecting those standard events. Additional custom behavior tracking is a separate job. If you do add Google Tag Manager later, scripts it loads will not show up in your theme files, so see [how to find a script loaded through Google Tag Manager](/blog/find-script-loaded-by-google-tag-manager-shopify).
 
 After connecting the property, verify the destination and test the events you expect. Check that a product view, cart addition, and test purchase reach the intended property before relying on the reports. [Google's Shopify tag setup instructions](https://support.google.com/analytics/answer/12183125) cover the connection and warn about duplicate tracking. Keep the Google Ads conversion action separate from the GA4 property: receiving an event in Analytics doesn't prove that the Ads conversion action is configured correctly.
 
