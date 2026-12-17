@@ -269,6 +269,58 @@ export const VS_PAGES: VsPage[] = [
     pickVigil:
       "You run a Shopify store and want every external script mapped to its theme file or app, leaked keys flagged, or a script switched off with an undo, from an AI agent. Vigil is in development, so use ObservePoint until it is live.",
   },
+  {
+    slug: "ghostsweep",
+    name: "GhostSweep",
+    listing: "https://apps.shopify.com/ghost-sweep",
+    checked: "17 Dec 2026",
+    title: "Vigil vs GhostSweep for Shopify leftover app code | Appnary",
+    description:
+      "GhostSweep scans a Shopify theme for code left by uninstalled apps and pinpoints the line. Vigil maps every external script on the storefront and flags leaked keys. A fact-checked comparison.",
+    intro:
+      "GhostSweep is built for one job: code that uninstalled apps left in your theme. Vigil is broader on what is running now: every external script, the theme file or app behind it, and leaked keys. GhostSweep is on the App Store today. Vigil is not yet.",
+    otherSummary:
+      "Per its Shopify listing, GhostSweep (developer Timi Studio, launched 9 June 2026) scans your theme for code left behind by uninstalled apps, using three detection methods: dead link detection, orphan resource scanning and orphan file matching. Findings get a three-level risk rating (Safe, Caution, Danger) and line-level pinpointing with the matching code shown. It exports reports as PDF or JSON, compares two scans, and can find and delete unused metafield definitions. One plan: Standard $20/month. The listing shows 0 reviews.",
+    rows: [
+      row(0, "Live on the Shopify App Store"),
+      row(1, "Finds leftover snippets, sections and assets from uninstalled apps in the theme, to the line. The listing does not describe a full inventory of external scripts"),
+      row(2, "Not listed"),
+      row(3, "Not listed for scripts. It can delete unused metafield definitions"),
+      row(4, "Not listed"),
+      row(5, "Not listed"),
+      row(6, "Standard $20/month"),
+    ],
+    pickOther:
+      "Your main job is finding code that uninstalled apps left in the theme, with risk ratings, line-level matches, scan comparison and PDF or JSON reports, and you want to install it today.",
+    pickVigil:
+      "You want every external script on the storefront mapped to its file or app, leaked keys flagged, or a script switched off with an undo, or you want to run the scan from an AI agent. Vigil is in development, so use GhostSweep until it is live.",
+  },
+  {
+    slug: "store-health",
+    name: "Store Health: Audit & Scan",
+    listing: "https://apps.shopify.com/store-scanner-health-check",
+    checked: "17 Dec 2026",
+    title: "Vigil vs Store Health: Audit & Scan for Shopify | Appnary",
+    description:
+      "Store Health audits ten areas of a Shopify store, from theme code and speed to SEO and metafields. Vigil focuses on external scripts and leaked keys. A fact-checked comparison.",
+    intro:
+      "Store Health: Audit & Scan is a wide health check with a score: ten areas in one scan, scripts being one of them. Vigil goes deeper on one area: every external script, the theme file or app behind it, and leaked keys. Store Health is on the App Store today. Vigil is not yet.",
+    otherSummary:
+      "Per its Shopify listing, Store Health: Audit & Scan (developer Ionia Studio, launched 11 February 2026) audits ten areas in one scan: theme code, page speed, scripts (including leftover code from uninstalled apps), products, broken links, SEO and AI visibility, accessibility, discounts, files and metafields. Issues are ranked by priority and code issues show the exact file and line. Page speed is measured with Google PageSpeed, with the apps that slow it down. It checks weekly that Google can still show your price and stars, and you can schedule scans, compare runs and export PDF. Plans: Free (4 preview scans), $19.99/month, $199.99/year. The listing shows a 5.0 rating from 8 reviews.",
+    rows: [
+      row(0, "Live on the Shopify App Store"),
+      row(1, "Finds slow scripts and leftover code from uninstalled apps with exact file references. The listing does not describe a full inventory of external scripts"),
+      row(2, "Not listed"),
+      row(3, "Not listed. It reports issues ranked by priority"),
+      row(4, "Not listed"),
+      row(5, "Not listed"),
+      row(6, "Free (4 preview scans), $19.99/month, $199.99/year"),
+    ],
+    pickOther:
+      "You want one broad store health check with a score, covering theme code, speed, SEO, accessibility, products and metafields, with scheduled scans and PDF reports, and you want to install it today.",
+    pickVigil:
+      "Your main question is which app or theme file added each external script, you want leaked keys flagged, or you want a script switched off with an undo or the scan run from an AI agent. Vigil is in development, so use Store Health until it is live.",
+  },
 ];
 
 // Adding a slug? Also add it to the /vs/ redirect allowlist in next.config.ts, or the page 308s to /vigil.
