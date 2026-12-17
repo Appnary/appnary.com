@@ -321,6 +321,58 @@ export const VS_PAGES: VsPage[] = [
     pickVigil:
       "Your main question is which app or theme file added each external script, you want leaked keys flagged, or you want a script switched off with an undo or the scan run from an AI agent. Vigil is in development, so use Store Health until it is live.",
   },
+  {
+    slug: "storelinter",
+    name: "StoreLinter: Store Health",
+    listing: "https://apps.shopify.com/storelinter",
+    checked: "17 Dec 2026",
+    title: "Vigil vs StoreLinter for Shopify store health | Appnary",
+    description:
+      "StoreLinter gives a Shopify store a 0\u2013100 health score across SEO, compliance and catalog, with reversible one-click fixes. Vigil maps external scripts and flags leaked keys. A fact-checked comparison.",
+    intro:
+      "StoreLinter is a broad health check with a score: SEO, compliance and catalog issues, fixed in one click. Vigil goes deeper on one area: every external script, the theme file or app behind it, and leaked keys. StoreLinter is on the App Store today. Vigil is not yet.",
+    otherSummary:
+      "Per its Shopify listing, StoreLinter: Store Health (developer Legitimate LLC, launched 29 May 2026) audits a store's SEO, compliance and catalog in seconds and gives a 0\u2013100 Health Score, with issues ranked by severity. It looks for missing alt text, broken meta descriptions, policy gaps and setup errors, and fixes issues such as alt text and meta descriptions in one click; every fix is reversible with full undo. You can re-run the audit at any time. Plans: Free, Pro $7.99/month with a 7-day free trial. The listing shows 0 reviews.",
+    rows: [
+      row(0, "Live on the Shopify App Store"),
+      row(1, "Not listed. It audits SEO, compliance and catalog issues such as alt text and meta descriptions"),
+      row(2, "Not listed"),
+      row(3, "Not listed. It can fix alt text and meta descriptions in one click, with full undo"),
+      row(4, "Not listed"),
+      row(5, "Not listed"),
+      row(6, "Free, Pro $7.99/month (7-day free trial)"),
+    ],
+    pickOther:
+      "You want a broad SEO, compliance and catalog health score with one-click, reversible fixes for things like alt text and meta descriptions, and you want to install it today.",
+    pickVigil:
+      "Your main question is which app or theme file added each external script, you want leaked keys flagged, or you want a script switched off with an undo or the scan run from an AI agent. Vigil is in development, so use StoreLinter until it is live.",
+  },
+  {
+    slug: "urlaudit",
+    name: "URLAudit",
+    listing: "https://apps.shopify.com/urlaudit",
+    checked: "17 Dec 2026",
+    title: "Vigil vs URLAudit for Shopify SEO and speed | Appnary",
+    description:
+      "URLAudit audits a Shopify store's SEO, speed, content and catalog with Lighthouse and priority actions. Vigil maps every external script and flags leaked keys. A fact-checked comparison.",
+    intro:
+      "URLAudit is a broad SEO and page-speed audit: it crawls your storefront, runs Lighthouse on mobile and desktop and ranks fixes by impact. Vigil goes deeper on one area: every external script, the theme file or app behind it, and leaked keys. URLAudit is on the App Store today. Vigil is not yet.",
+    otherSummary:
+      "Per its Shopify listing, URLAudit (developer URLAudit, LLC, launched 29 September 2025) crawls your storefront and runs Lighthouse audits on mobile and desktop, reviewing SEO, page speed, content, accessibility and e-commerce signals. It ranks issues by impact and effort into Priority Actions and points to fixes for meta tags, broken links, Core Web Vitals, alt text, schema markup and catalog risks such as inventory gaps, price outliers and vendor concentration. It also schedules recurring audits, tracks score history and alerts on regressions. Plans: Free Sample (50 product pages per scan), Growth $29.99/month or $287.90/year, Enterprise $99.99/month or $959.90/year, the paid plans with a 3-day trial. The listing shows a 5.0 rating from 8 reviews.",
+    rows: [
+      row(0, "Live on the Shopify App Store"),
+      row(1, "Not listed. It crawls the storefront and runs Lighthouse audits on mobile and desktop"),
+      row(2, "Not listed"),
+      row(3, "Not listed. It gives priority actions to fix meta tags, broken links, Core Web Vitals, alt text and schema markup"),
+      row(4, "Not listed"),
+      row(5, "Not listed"),
+      row(6, "Free Sample (50 product pages per scan), Growth $29.99/month or $287.90/year, Enterprise $99.99/month or $959.90/year"),
+    ],
+    pickOther:
+      "You want a broad SEO and speed audit with Lighthouse on mobile and desktop, priority actions, scheduled scans and score history, and you want to install it today.",
+    pickVigil:
+      "Your main question is which app or theme file added each external script, you want leaked keys flagged, or you want a script switched off with an undo or the scan run from an AI agent. Vigil is in development, so use URLAudit until it is live.",
+  },
 ];
 
 // Adding a slug? Also add it to the /vs/ redirect allowlist in next.config.ts, or the page 308s to /vigil.
