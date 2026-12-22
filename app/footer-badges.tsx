@@ -201,33 +201,6 @@ export function FooterBadges(): ReactNode {
               style={{ height: "40px", width: "auto" }}
             />
           </a>
-          <a
-            className="footer-badge-card"
-            href="https://launchsoar.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-launch-badge="true"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "10px",
-              padding: "10px 14px",
-              border: "1px solid #e5e7eb",
-              borderRadius: "9999px",
-              background: "#ffffff",
-              color: "#111827",
-              textDecoration: "none",
-              fontFamily:
-                "ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial",
-              lineHeight: 1,
-            }}
-          >
-            <img src="https://launchsoar.com/logo.png" alt="Launch" style={{ height: "18px", width: "auto" }} />
-            <span style={{ display: "flex", flexDirection: "column", gap: "2px", lineHeight: 1.1 }}>
-              <span style={{ fontSize: "12px", opacity: 0.8 }}>Listed on</span>
-              <span style={{ fontSize: "14px", fontWeight: 700 }}>Launch</span>
-            </span>
-          </a>
           <a href="https://shipgrowth.dev" target="_blank" rel="noopener noreferrer">
             <img
               src="https://storage.shipgrowth.dev/badge-light.png"
@@ -345,17 +318,6 @@ export function FooterBadges(): ReactNode {
                 LaunchVoid
               </text>
             </svg>
-          </a>
-          <a
-            href="https://spacerrapps.com/apps/appnary?utm_source=badge&utm_medium=referral&utm_campaign=featured"
-            target="_blank"
-            rel="noopener"
-          >
-            <img
-              src="https://spacerrapps.com/badge/appnary.svg?v=3&theme=dark"
-              alt="Appnary is featured on SpacerrApps"
-              width="234"
-              height="54" loading="lazy" decoding="async" />
           </a>
           <a href="https://sumodir.com" target="_blank" rel="dofollow">
             <img src="https://sumodir.com/badge.png" alt="Featured on SumoDir" width="200" height="54" loading="lazy" decoding="async" />
@@ -1105,9 +1067,6 @@ export function FooterBadges(): ReactNode {
           <a href="https://launchaf.com/" target="_blank" rel="noopener">
             <img src="https://launchaf.com/api/badge/light?v=launchaf-blue-2026-2" alt="Featured on LaunchAF" loading="lazy" decoding="async" />
           </a>
-          <a href="https://launchelion.com" target="_blank" rel="noopener">
-            <img src="https://launchelion.com/api/badge" alt="Featured on Launchelion" width="229" height="64" loading="lazy" decoding="async" />
-          </a>
           <a href="https://launchtory.com/" target="_blank" rel="noopener">
             <img src="https://img.shields.io/badge/Featured%20on-Launchtory-2563eb?style=for-the-badge" alt="Featured on Launchtory" height="28" loading="lazy" decoding="async" />
           </a>
@@ -1262,8 +1221,8 @@ export function FooterBadges(): ReactNode {
           <a href="https://dirpilot.com/tools?ref=badge-hangar" target="_blank" rel="noopener">
             <img src="https://dirpilot.com/badges/hangar-light.svg" alt="Live on DirPilot" width="250" height="54" loading="lazy" decoding="async" />
           </a>
-          <a href="https://hiproducty.com" target="_blank" rel="noopener noreferrer">
-            <img src="https://hiproducty.com/badge.svg" alt="Featured on Hiproducty" loading="lazy" decoding="async" />
+          <a href="https://hiproducty.com" target="_blank" rel="nofollow noopener">
+            <img src="/badges/hiproducty.svg" alt="Featured on Hiproducty" loading="lazy" decoding="async" />
           </a>
           <a href="https://productwill.com" target="_blank" rel="noopener noreferrer">
             <img src="https://productwill.com/badages-awards.svg" alt="Featured on Product Will" style={{ height: "54px", width: "auto" }} loading="lazy" decoding="async" />
