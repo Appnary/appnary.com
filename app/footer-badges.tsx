@@ -1259,8 +1259,8 @@ export function FooterBadges(): ReactNode {
           <a href="https://www.shipnlaunch.com/" target="_blank" rel="noopener noreferrer">
             <img src="https://www.shipnlaunch.com/badges/featured-light.svg" alt="Featured on ShipNLaunch" width="240" height="56" loading="lazy" decoding="async" />
           </a>
-          <a href="https://startupog.com" target="_blank" rel="noopener">
-            <img src="https://startupog.com/startupog-badge-wide.webp" alt="Featured on StartupOG" width="250" height="54" loading="lazy" decoding="async" />
+          <a href="https://startupog.com/products/appnary" target="_blank" rel="noopener nofollow">
+            <img src="https://startupog.com/startupog-badge-wide.webp" alt="Appnary features and pricing on StartupOG" width="250" height="54" loading="lazy" decoding="async" />
           </a>
           <a
             href="https://launchkoala.com"
